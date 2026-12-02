@@ -126,48 +126,45 @@ export const servicesContent = {
       engagement: "Starting point: Diagnostic Deep-Dive (1–2 weeks)",
     },
   ],
-  engagements: {
-    heading: "Engagement models",
+  approach: {
+    heading: "How any engagement works.",
     description:
-      "Every practice area can be engaged through one of four models, depending on scope, urgency, and your team's capacity. All engagements share the same methodology: diagnose, design, enable, step back.",
-    models: [
+      "Every practice area follows the same delivery approach. The scope varies, the structure does not.",
+    phases: [
       {
-        title: "Diagnostic Deep-Dive",
-        duration: "1–2 weeks",
-        range: "€5k–€10k",
+        number: "01",
+        title: "Diagnose",
         description:
-          "Structured assessment with findings report. Delivers a clear hypothesis about the 2–3 highest-leverage interventions — no obligation to continue.",
+          "Structured interviews, system observation, data analysis. We identify the 2\u20133 highest-leverage interventions before we propose any solution.",
       },
       {
-        title: "Operations Strategy & Target Operating Model",
-        duration: "4–8 weeks",
-        range: "€20k–€40k",
+        number: "02",
+        title: "Design",
         description:
-          "Full operating model design: team topology, sourcing architecture, governance framework, transition roadmap, and business case. The core engagement for organizations ready to stabilize.",
+          "Target operating model, roadmap, sourcing architecture, governance framework. Concrete artifacts you can execute against, not slide decks.",
       },
       {
-        title: "Team Capability Building",
-        duration: "Part of engagement or standalone",
-        range: "€10k–€20k",
+        number: "03",
+        title: "Enable",
         description:
-          "Upskilling needs analysis, technical leadership coaching, hiring support, and retention strategy. Capability transfer that survives the engagement.",
+          "Coach your team through implementation. Help with hiring. Review decisions. We do not take over delivery \u2014 we make your team better at it.",
       },
       {
-        title: "Advisory Retainer / Fractional Head of Operations",
-        duration: "3–12 months",
-        range: "€10k–€25k/month",
+        number: "04",
+        title: "Step Back",
         description:
-          "Part-time strategic leadership for organizations that need senior operational guidance without a full-time hire. Explicit exit condition built into every engagement.",
+          "Reduce to check-in cadence. You own the operations. Every engagement has an exit condition built in from day one.",
       },
     ],
+    cta: "Every engagement starts with a conversation. No pitch, no deck \u2014 just a discussion about what is breaking and whether we can help.",
+    link: {
+      href: "/approach",
+      label: "Read the Pallas Method \u2192",
+    },
   },
   principle: {
     heading: "How we are different.",
     body: "We do not staff projects. We do not mark up subcontractors. We do not sell multi-year transformation programmes. Every engagement has an exit condition: your team running the operating model without us. That is how we know it worked.",
-    link: {
-      href: "/approach",
-      label: "Read the Pallas Method →",
-    },
   },
 } as const;
 

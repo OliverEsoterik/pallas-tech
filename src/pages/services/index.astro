@@ -57,21 +57,28 @@ const structuredData = {
     <section class="section surface-section">
       <div class="container">
         <div class="section-intro">
-          <p class="label-eyebrow reveal">{servicesContent.engagements.heading}</p>
-          <p class="section-intro__body reveal reveal-delay-1">{servicesContent.engagements.description}</p>
+          <p class="label-eyebrow reveal">{servicesContent.approach.heading}</p>
+          <p class="section-intro__body reveal reveal-delay-1">{servicesContent.approach.description}</p>
         </div>
 
-        <div class="engagement-grid">
-          {servicesContent.engagements.models.map((model) => (
-            <div class="engagement-card reveal">
-              <h3 class="engagement-card__title">{model.title}</h3>
-              <div class="engagement-card__meta">
-                <span>{model.duration}</span>
-                <span class="engagement-card__range">{model.range}</span>
+        <div class="approach-phases">
+          {servicesContent.approach.phases.map((phase) => (
+            <div class="approach-phase reveal">
+              <span class="approach-phase__number">{phase.number}</span>
+              <div>
+                <h3 class="approach-phase__title">{phase.title}</h3>
+                <p class="approach-phase__description">{phase.description}</p>
               </div>
-              <p class="engagement-card__description">{model.description}</p>
             </div>
           ))}
+        </div>
+
+        <div class="approach-cta reveal">
+          <p>{servicesContent.approach.cta}</p>
+          <div class="hero-actions" style="margin-top: 1.5rem;">
+            <a class="button-link" href="/contact">Book a call <span aria-hidden="true">→</span></a>
+            <a class="button-link button-link--outline" href={servicesContent.approach.link.href}>{servicesContent.approach.link.label}</a>
+          </div>
         </div>
       </div>
     </section>
@@ -83,10 +90,6 @@ const structuredData = {
         </div>
         <div class="reveal">
           <p class="principle-text">{servicesContent.principle.body}</p>
-          <div class="hero-actions" style="margin-top: 2.5rem;">
-            <a class="button-link" href={servicesContent.principle.link.href}>{servicesContent.principle.link.label}</a>
-            <a class="button-link button-link--outline" href="/contact">Book a call <span aria-hidden="true">→</span></a>
-          </div>
         </div>
       </div>
     </section>
