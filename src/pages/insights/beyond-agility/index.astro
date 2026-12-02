@@ -1,0 +1,116 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import Footer from "../../../components/Footer.astro";
+import Nav from "../../../components/Nav.astro";
+---
+
+<BaseLayout title="Beyond Agility" description="Why agile adoption fails for operations teams — and how to automate your way out.">
+  <Nav />
+
+  <main id="main">
+    <article class="post">
+      <div class="container">
+        <div class="post__header">
+          <p class="label-eyebrow">Blog · 15 min read</p>
+          <h1 class="display post__title">Beyond Agility</h1>
+          <p class="post__meta">November 2026</p>
+        </div>
+
+        <div class="post__content">
+          <p class="post__lead">Why agile adoption fails for operations teams, and how to automate your way out.</p>
+
+          <hr />
+
+          <h2>The Setting</h2>
+
+          <p>You cannot become agile by adopting a tool. You become scalable by measuring operational demand, and then automating it out of existence, one engineer-owned increment at a time.</p>
+
+          <p>Most organisations attempt to do the opposite: they introduce a delivery method, install the software that accompanies it, and expect the operational workload underneath to adopt. It does not. Operational demand arrives whether or not a sprint cadence exists to receive it, and the teams that absorb that demand are judged against a plan that cannot represent their actual work.</p>
+
+          <p>This is not a proposal to abolish ITIL, replace a ticketing platform, or fund additional headcount. It is a proposal to look at the way operational demand enters the organisation and how to deal with it. ITIL's own single-point-of-contact principle supplies the discipline to do that, and DevOps supplies the automation loop that converts the resulting data into reduced demand. These two principles complement each other.</p>
+
+          <p>The organisation is already paying for its operational workload. It is simply not receiving an invoice for it.</p>
+
+          <p>According to Brown and Hellerstein (2005), the operations share of IT budgets is often 50–80%. A figure that has held steady for decades. This is not a temporary condition awaiting a fix. It is the steady state of an organisation that needs to operate what it builds.</p>
+
+          <p>This situation introduces a critical risk that threatens every single organization. When operational knowledge and permissions are concentrated rather than distributed, stability becomes fragile. Survival of entire platforms often hinges on a single point of failure: the few people who hold the access rights, understand the undocumented procedures, and remember how the system is actually run.</p>
+
+          <p>An organisation spending half its technology budget on operations, operating critical systems resting on single persons, is not experiencing a delivery problem. It is carrying an unhedged liability that appears in no risk register.</p>
+
+          <h2>Why the Method Was Never the Problem</h2>
+
+          <p>ITIL did not fail. ITIL 4 adopted the terminology of competing frameworks. Its guiding principles "reflect the core guidance and objectives of multiple frameworks, including ITSM, Agile, Lean, and DevOps" (PeopleCert, 2025). But what actually fails is more specific: an operating model in which a method is adopted, but the handling of demand and the allocation of capacity remain untouched.</p>
+
+          <p>The pattern is visible in transformation data. Ninety-four per cent of companies have moved towards agile initiatives and two thirds claim success, yet "only about half of the companies that claim high agile maturity have actually achieved their transformation goals and can point to real business impact" (BCG, 2024). The failure is not in the framework. It is in what the transformation left unchanged.</p>
+
+          <p>What the transformation leaves unchanged is visible in the operating reality. Teams are carrying an operational load that leadership cannot address by hiring, and should not. Operational work does not scale with people, and adding engineers to a demand stream that recurs at the same rate buys one increment of relief and then repeats the problem at a larger salary base. So the organisation reaches for the lever available to it. Agile working is introduced, and the introduction takes the form of a tool rollout. Work with Jira, work in sprints, and the problems will resolve.</p>
+
+          <p>For teams with little operational work, this is broadly true. For operations teams in IT, the same rollout produces confusion before it produces anything else.</p>
+
+          <blockquote>
+            <p>Should we now transfer all our operational work into Jira? How can we plan operational tasks we do not have yet, because they occur unplanned? How can we plan the capacity of our team?</p>
+          </blockquote>
+
+          <p>The reconciliation is straightforward. ITIL contributes the ingress discipline: a single point of contact through which demand is captured, classified and measured. DevOps contributes the loop that turns that measurement into automation and feedback. An organisation that runs the first without the second accumulates data it never uses and does not reduce the operational work. One that runs the second without the first automates a demand stream it cannot see.</p>
+
+          <h3>The Invisible Demand Problem</h3>
+
+          <p>In a majority of organisations, the same pattern appears: engineers obtain access, rule changes and minor configuration adjustments by messaging a colleague. These are small things. They are also, in aggregate, the operational workload.</p>
+
+          <p>The concentration is the problem, not the informality. A small number of people hold the permissions, know the procedure, and are willing to help. They become the team's de facto service desk, working without a queue, a record, or a limit.</p>
+
+          <p>There is direct measurement of this, and it comes from an organisation with unusually strong operational discipline. Google's reliability organisation reports that "SREs report that their top source of toil is interrupts (that is, non-urgent service-related messages and emails)" — ranked above on-call response and above releases (Beyer et al., 2016). The largest single component of operational waste, in one of the most automated environments in the industry, is exactly the informal request channel described above.</p>
+
+          <h3>High Utilisation Is Not Efficiency</h3>
+
+          <p>The truth that most leadership teams miss: at high utilisation, small reductions in capacity produce large increases in queue wait time. And this is the dominant force in team performance.</p>
+
+          <p>This demand is real, expensive, and invisible. It does not appear in the plan, so it cannot be resourced. It does not appear in a queue, so it cannot be prioritised. It does not appear in a report, so it cannot be defended. And because it is invisible, the organisation concludes the team has a performance problem rather than a demand problem.</p>
+
+          <h2>First Principles and the Alternative Model</h2>
+
+          <p>An IT team will always carry operational accountability for the systems it owns. If something breaks, the team fixes it. That obligation does not vary with the delivery method in use. You build it, you run it.</p>
+
+          <p>Agile working will not resolve this. The change required is not in how the team works. It is in three things the team currently does not control: what enters its queue, whether that queue is measured, and whether any capacity exists to reduce the queue's future contents.</p>
+
+          <p>The reconciliation between ITIL and DevOps is the operating model that makes this work. The service desk practice produces the measurement; automation consumes it. But the model begins before either of those: it begins with channelling every request through a single ingress point. Not to gatekeep. To make the work visible.</p>
+
+          <ol>
+            <li><strong>Ingress Boundary</strong> — a single measurable entry point for operational demand.</li>
+            <li><strong>Demand Ledger</strong> — volume, type, and effort by request class.</li>
+            <li><strong>Pattern Analysis</strong> — frequency × expected lifetime × automation cost.</li>
+            <li><strong>Automation Pipeline</strong> — one ticket per increment.</li>
+            <li><strong>Ownership and Capability</strong> — engineer-owned assets the team can maintain.</li>
+            <li><strong>Self-Service Destination</strong> — demand retired at source, so the ticket is never raised again.</li>
+          </ol>
+
+          <h2>How to Run in Practice</h2>
+
+          <p>An understaffed team is the normal case. Even a team whose staffing is balanced would probably consume its entire capacity on daily operational work, leaving nothing for anything else. There is no version of this model that begins with available capacity, and any proposal that assumes it is not credible.</p>
+
+          <p>Take development work as a small percentage of operations time. Start small, and scale from there. The team will not notice a single hour here or there; it will notice what happens when the first automation it owns retires a request entirely.</p>
+
+          <h3>One Session, One List</h3>
+
+          <p>Start with a working session with the team. Not a workshop series, not a facilitated offsite. One session, one list. The list is produced by the team, ranked by what bothers them most: the work that is time-consuming and repeating.</p>
+
+          <h3>The Engineers Own What They Build</h3>
+
+          <p>Automation built centrally and delivered to an operations team will probably fail. A team will feel no ownership over a solution it did not design, does not understand, and cannot maintain. The solution becomes a new source of operational work rather than a reduction.</p>
+
+          <p>Engineers want workflows they own. A solution chosen by the people who perform the work is maintained by them; a solution imposed on them is maintained by whoever imposed it. Ownership is the mechanism by which automation quality is maintained without a central bottleneck.</p>
+
+          <h3>What the Model Returns</h3>
+
+          <p>Three things to start with: a single ingress point for demand, a way to measure it, and a protected slice of engineering time. One sprint, one ticket per increment. You grow from there.</p>
+
+          <p>The first quarter will tell you more about your own operational reality than any benchmark would do. You will know your top request types by volume and effort and probably have retired at least one of them. The person who used to be the only one who could handle that request will no longer be the bottleneck.</p>
+
+          <p style="font-style: italic; color: var(--muted);">Operational demand in IT organisations does not disappear because a delivery method changes. It disappears because someone measures it, ranks it, and automation retires it at the source.</p>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <Footer />
+</BaseLayout>

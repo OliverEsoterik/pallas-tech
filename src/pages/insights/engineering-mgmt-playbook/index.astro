@@ -1,0 +1,179 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import Footer from "../../../components/Footer.astro";
+import Nav from "../../../components/Nav.astro";
+---
+
+<BaseLayout title="An Engineering Management Playbook" description="Distilled practices from the most effective engineering managers in the world.">
+  <Nav />
+
+  <main id="main">
+    <article class="post">
+      <div class="container">
+        <div class="post__header">
+          <p class="label-eyebrow">Blog · 30 min read</p>
+          <h1 class="display post__title">An Engineering Management Playbook</h1>
+          <p class="post__meta">August 2026</p>
+        </div>
+
+        <div class="post__content">
+          <p class="post__lead">Distilled practices from the most effective engineering managers in the world. Every rule here traces to a specific practice from Will Larson, Camille Fournier, Julie Zhuo, Lara Hogan, Kim Scott, James Stanier, and the academic research on software engineering management. Nothing is here because it seemed standard.</p>
+
+          <hr />
+
+          <h2>1. Communication</h2>
+
+          <p><strong>1.1. The 1:1 is their meeting, not yours.</strong> The direct report should talk 80% of the time. Ask: "What's on your mind?" "What do you need from me?" <em>(Source: Camille Fournier, "The Manager's Path")</em></p>
+
+          <p><strong>1.2. Feedback in every 1:1, not just at review time.</strong> Deliver at least one specific piece of positive feedback and one area for growth in every 1:1. This normalizes feedback and removes the anxiety of performance reviews. <em>(Source: Julie Zhuo, "The Making of a Manager")</em></p>
+
+          <p><strong>1.3. Use the Radical Candor framework.</strong> Map feedback into the 2x2 grid: Care Personally × Challenge Directly. The most common failure mode for new managers is Ruinous Empathy — high care, low challenge. Deliver criticism directly with care. <em>(Source: Kim Scott, "Radical Candor")</em></p>
+
+          <p><strong>1.4. Write first, talk second.</strong> Every decision, every proposal, every significant meeting outcome — write it down and share it async before discussing synchronously. Written culture scales. <em>(Source: Will Larson; GitLab handbook)</em></p>
+
+          <p><strong>1.5. Frame problems as business problems, not people problems.</strong> Don't say "we need more engineers." Say "our feature delivery timeline slipped by 30% because our bus factor is 1 on the critical path." <em>(Source: Camille Fournier)</em></p>
+
+          <p><strong>1.6. Communication ability predicts leadership more than code output.</strong> Academic research analyzing 133M GitHub interactions found that communication ability and community-building skills are stronger predictors of leader emergence than pure technical contribution. <em>(Source: arXiv 2203.10871)</em></p>
+
+          <h2>2. Code Quality & Review</h2>
+
+          <p><strong>2.1. Keep PRs small.</strong> PRs under 200–400 lines get reviewed 50% faster, have higher quality feedback, and lower revert rates. Anything larger must be broken into smaller changes. <em>(Source: Google Engineering Practices; SmartBear/Harvard study)</em></p>
+
+          <p><strong>2.2. Code review is knowledge transfer, not gatekeeping.</strong> Reviewers should start with high-level structure before nitpicking style. A PR without a description is not ready for review. <em>(Source: Will Larson)</em></p>
+
+          <p><strong>2.3. What you recognize is what you reward.</strong> The behaviors you highlight in code reviews, demos, and promotion packets become the de facto standards. If you reward shipping velocity in public while talking about quality in private, your team will optimize for velocity. <em>(Source: Lara Hogan)</em></p>
+
+          <p><strong>2.4. Human review is non-negotiable with AI-generated code.</strong> AI-generated code entering repositories creates a self-training loop risk. Human PR review interrupts this loop and prevents model collapse. <em>(Source: arXiv 2506.2636; Will Larson)</em></p>
+
+          <p><strong>2.5. Quality comes from tight feedback loops.</strong> The most effective way to improve software quality is to create a tight feedback loop between writing code and seeing it fail in production. <em>(Source: Will Larson; Forsgren, Humble, Kim, "Accelerate")</em></p>
+
+          <h2>3. Context</h2>
+
+          <p><strong>3.1. Context is the manager's primary deliverable.</strong> Engineers who understand the "why" make better autonomous decisions. Your job is to provide context about constraints, goals, and tradeoffs — then step back. <em>(Source: Will Larson, "Layers of Context")</em></p>
+
+          <p><strong>3.2. All interesting problems operate across multiple context layers.</strong> When evaluating a proposal, identify the context layers: the team's context, the infrastructure team's context, and the leadership's context. Diagnose whether the problem is missing context layers, not technical merit. <em>(Source: Will Larson)</em></p>
+
+          <p><strong>3.3. Translate executive energy, don't fight it.</strong> Executives are generally directionally correct but specifically wrong. Instead of fighting a bad idea, translate it into a useful one. <em>(Source: Will Larson)</em></p>
+
+          <p><strong>3.4. Extract the kernel.</strong> When someone asks a question that seems off-base, identify the true intent. If an executive asks about a specific tool, the kernel is almost certainly about the timeline feeling too slow. <em>(Source: Will Larson)</em></p>
+
+          <p><strong>3.5. No Wrong Doors.</strong> The first responder should be a navigator, not a bouncer. Make the first contact point a support system for navigating the organization. <em>(Source: Will Larson)</em></p>
+
+          <p><strong>3.6. Ownership without context is just responsibility without authority.</strong> Pair ownership with decision-making power. Modular codebases with clear boundaries enable meaningful ownership. <em>(Source: arXiv 2505.14220)</em></p>
+
+          <h2>4. Delegation</h2>
+
+          <p><strong>4.1. Delegate outcomes, not tasks.</strong> Give the "what" and the "why," not the "how." Specify: the problem to solve, the success criteria, the deadline, and the boundary of authority. <em>(Source: Julie Zhuo)</em></p>
+
+          <p><strong>4.2. The progressive autonomy ladder.</strong> Watch me do it → We do it together → You do it, I review → You do it. Move up deliberately. <em>(Source: Julie Zhuo)</em></p>
+
+          <p><strong>4.3. After delegating, don't disappear.</strong> Schedule three check-in points: 25% progress, 50% progress, 90% progress. <em>(Source: Julie Zhuo)</em></p>
+
+          <p><strong>4.4. Delegation is a learnable skill.</strong> Effective delegation combined with transformational leadership improves workflow, team motivation, and productivity. <em>(Source: arXiv 2405.01612)</em></p>
+
+          <p><strong>4.5. The delegation checklist.</strong> (1) Have they done it before? (2) Do they understand the success criteria? (3) Do they know where to get help? (4) Have we agreed on check-in cadence? <em>(Source: James Stanier)</em></p>
+
+          <p><strong>4.6. If delegation feels hard, you're not delegating enough.</strong> If you're the only person who can do something, that's a bus factor problem. <em>(Source: Sarah Drasner)</em></p>
+
+          <h2>5. Asking the Right Questions</h2>
+
+          <p><strong>5.1. Ask first, assert second.</strong> Before giving feedback, ask: "What have you already tried? What constraints are you working under?" <em>(Source: Will Larson)</em></p>
+
+          <p><strong>5.2. Replace generic questions with specific ones.</strong> Instead of "How are things going?" ask "What's one thing you'd change about your workday if you could?" <em>(Source: Lara Hogan)</em></p>
+
+          <p><strong>5.3. For stuck employees, probe don't prescribe.</strong> Ask: "What part of this feels hardest to you right now?" "If you knew you couldn't fail, what would you try?" <em>(Source: Lara Hogan)</em></p>
+
+          <p><strong>5.4. The "why can't they just X" test.</strong> Every time you think "Why can't they just X," you're missing context. Investigate it. <em>(Source: Lara Hogan)</em></p>
+
+          <p><strong>5.5. Before asserting, audit your own confidence.</strong> Why are you confident in your perspective? If you can't explain it, you won't convince others. <em>(Source: Will Larson)</em></p>
+
+          <h2>6. Tools & Systems</h2>
+
+          <p><strong>6.1. Tools should solve current problems, not aspirational ones.</strong> Choose tools for where you are, not where you wish you were. <em>(Source: Will Larson)</em></p>
+
+          <p><strong>6.2. Culture problems are usually systems problems.</strong> A company that wants to "move with urgency" but requires founder approval on all external work doesn't have a culture problem — it has a bottleneck problem. Fix the system; the culture follows. <em>(Source: Will Larson)</em></p>
+
+          <p><strong>6.3. Keep tracking overhead under 5–10% of engineering time.</strong> Track outcomes, not output — what shipped and what impact it had. <em>(Source: Camille Fournier; Will Larson)</em></p>
+
+          <p><strong>6.4. Measure DORA metrics, ignore activity metrics.</strong> The Four Key Metrics: Deployment frequency, Lead time for changes, Mean time to recover, Change failure rate. Ignore lines of code and individual velocity. <em>(Source: Forsgren, Humble, Kim, "Accelerate")</em></p>
+
+          <p><strong>6.5. Strategy emerges from design documents, not from offsites.</strong> To write an engineering strategy, write five design documents and pull the similarities out. <em>(Source: Will Larson)</em></p>
+
+          <p><strong>6.6. Retrospectives are the highest-leverage tool for improvement.</strong> Most issues found in retrospectives are team-level learning items, not technical. <em>(Source: arXiv 1805.10310)</em></p>
+
+          <p><strong>6.7. ADRs prevent recurring debates.</strong> Architecture Decision Records capture context, decision, and consequences for every architectural choice. <em>(Source: Michael Nygard / ThoughtWorks)</em></p>
+
+          <p><strong>6.8. Design teams for cognitive load, not org charts.</strong> A team's maximum cognitive load is roughly constant. Resize ownership boundaries, not headcount. <em>(Source: Skelton & Pais, "Team Topologies")</em></p>
+
+          <h2>7. Skills Development</h2>
+
+          <p><strong>7.1. Tackle unhappiness causes before trying to boost happiness.</strong> Remove blockers, reduce context switching, fix broken build pipelines. This is higher ROI than perks or team-building. <em>(Source: arXiv 1703.01575)</em></p>
+
+          <p><strong>7.2. Categorize overwhelm and address each type differently.</strong> Communication overwhelm → async-first. Disturbance → focus time blocks. Variety → clear ownership areas. Technical → mentoring. <em>(Source: arXiv 2406.00606)</em></p>
+
+          <p><strong>7.3. Recognize non-code contributions.</strong> Mentoring, code review quality, documentation, process improvements — these sustain team health. Make invisible work visible. <em>(Source: arXiv 2007.08237; Julie Zhuo)</em></p>
+
+          <p><strong>7.4. Public credit is the most underused management tool.</strong> Praise in public, coach in private. Be deliberate about what you recognize. <em>(Source: Lara Hogan; Camille Fournier)</em></p>
+
+          <p><strong>7.5. Vicarious learning is real.</strong> Teams absorb skills by watching others and hearing about mistakes. Postmortems are great for building context. <em>(Source: Lara Hogan)</em></p>
+
+          <p><strong>7.6. Conflict resolution training is a prerequisite for team autonomy.</strong> Most conflicts originate at the team level, not the individual level. <em>(Source: arXiv 1904.06285)</em></p>
+
+          <h2>8. Decision-Making</h2>
+
+          <p><strong>8.1. Use structured frameworks, not intuition.</strong> Technical decisions are susceptible to systematic cognitive biases: anchoring, confirmation bias, planning fallacy. Mitigate with pre-mortems, independent estimates, and decision matrices. <em>(Source: arXiv 1707.03869)</em></p>
+
+          <p><strong>8.2. Technical debt decisions must be framed in business terms.</strong> Cost of delay, risk exposure, feature velocity impact — these are the language stakeholders understand. <em>(Source: arXiv 2010.09711)</em></p>
+
+          <p><strong>8.3. Default to "yes, and here's what it costs."</strong> When leadership asks for something, say "yes, and to do that we'll have to delay X, reduce quality on Y, or add headcount Z. Which do you prefer?" <em>(Source: Fitzpatrick & Collins-Sussman)</em></p>
+
+          <p><strong>8.4. Use the "three levels" structure for leadership updates.</strong> Level 1: Exec summary (3 sentences). Level 2: Key data (1 paragraph). Level 3: Supporting details (appendix). Always lead with Level 1. <em>(Source: James Stanier)</em></p>
+
+          <p><strong>8.5. The 24-hour pre-read.</strong> Send a brief email 24 hours before a meeting with the situation and your proposed solution. This is the single highest-ROI communication habit. <em>(Source: Camille Fournier)</em></p>
+
+          <h2>9. Hiring & Onboarding</h2>
+
+          <p><strong>9.1. Size teams in the 6–8 person Goldilocks zone.</strong> Teams smaller than 4 lack bus factor. Teams larger than 10 suffer from coordination overhead. Split before 10. <em>(Source: Will Larson)</em></p>
+
+          <p><strong>9.2. Don't hire to backfill — hire to solve a constraint.</strong> Identify the single constraint most limiting the team's output. Design the role around that constraint. <em>(Source: Will Larson)</em></p>
+
+          <p><strong>9.3. Always hire for resilience.</strong> Ask behavioral questions about projects that went wrong, feedback they disagreed with, difficult stakeholders. <em>(Source: Camille Fournier)</em></p>
+
+          <p><strong>9.4. Structure onboarding with clear milestones.</strong> Week 1: dev environment set up, first small PR. Month 1: shipped something to production. Month 3: owns a small project. <em>(Source: Camille Fournier; Julie Zhuo)</em></p>
+
+          <p><strong>9.5. First small win in the first week.</strong> Every new hire should ship something — even if trivial — within their first 7 days. <em>(Source: Camille Fournier)</em></p>
+
+          <h2>10. Performance & Conflict</h2>
+
+          <p><strong>10.1. Distinguish "skill" vs "will" before intervening.</strong> Skill problems need training. Will problems need clear expectations and consequences. Mixing them up is the most common performance management mistake. <em>(Source: Kim Scott)</em></p>
+
+          <p><strong>10.2. Look for organizational bugs before individual bugs.</strong> When someone underperforms, first check the system. Fix the system first, then the person. <em>(Source: Fitzpatrick & Collins-Sussman)</em></p>
+
+          <p><strong>10.3. Document everything before a PIP.</strong> Ensure you have written feedback from at least 4 weeks of 1:1s, specific examples, and evidence that coaching was attempted. A PIP should never be a surprise. <em>(Source: Camille Fournier)</em></p>
+
+          <p><strong>10.4. Early intervention for conflict is everything.</strong> If you know about two team members who don't work well together, address it within a week. <em>(Source: Kim Scott; Will Larson)</em></p>
+
+          <p><strong>10.5. The "Boat Anchor" rule.</strong> Someone who is brilliant but toxic is a net negative. A 10x engineer who makes 10 other people 50% less productive is destroying value. <em>(Source: Fitzpatrick & Collins-Sussman)</em></p>
+
+          <h2>11. Be a Thermostat, Not a Thermometer</h2>
+
+          <p><strong>11.1. You set the temperature of the room.</strong> If you bring panic, the team panics. If you bring calm and direction, the team follows. <em>(Source: Lara Hogan)</em></p>
+
+          <p><strong>11.2. The leader saying "I was wrong" is the highest-leverage culture move.</strong> It gives the entire team permission to be wrong, to learn, and to speak up. <em>(Source: Fitzpatrick & Collins-Sussman)</em></p>
+
+          <p><strong>11.3. Be a navigator, not a gate.</strong> Teach your team how to influence peers, build support, and work the system to get things done. <em>(Source: Will Larson)</em></p>
+
+          <p><strong>11.4. Build organizational influence before you need it.</strong> Write documents, give talks, run working groups. Influence cannot be borrowed instantly — it must be deposited over time. <em>(Source: Will Larson)</em></p>
+
+          <p><strong>11.5. Sponsor people, don't just mentor them.</strong> Mentorship is advice. Sponsorship is putting your thumb on the scale. <em>(Source: Will Larson)</em></p>
+
+          <hr />
+
+          <p style="font-size: 0.875rem; color: var(--muted);"><em>Primary sources: Will Larson (An Elegant Puzzle, Staff Engineer), Camille Fournier (The Manager's Path), Julie Zhuo (The Making of a Manager), Lara Hogan (Resilient Management), Kim Scott (Radical Candor), James Stanier (The Engineering Executive's Way), Fitzpatrick & Collins-Sussman (Debugging Teams), Skelton & Pais (Team Topologies), Forsgren, Humble & Kim (Accelerate), and academic research from arXiv and Google DORA.</em></p>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <Footer />
+</BaseLayout>
