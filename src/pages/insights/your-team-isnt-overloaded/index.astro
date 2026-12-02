@@ -2,16 +2,8 @@
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import Footer from "../../../components/Footer.astro";
 import Nav from "../../../components/Nav.astro";
-import { siteConfig } from "../../../config/site";
+import ResearchPaperForm from "../../../components/ResearchPaperForm.astro";
 ---
-
-<!--
-  TO CREATE A NEW BLOG POST:
-  1. Copy this file to src/pages/insights/your-post-slug/index.astro
-  2. Change the title and description in the frontmatter above
-  3. Replace the content below with your post
-  4. Add or remove the research paper section at the bottom
--->
 
 <BaseLayout title="Your team isn't overloaded — it's structurally misaligned" description="Why adding headcount rarely fixes operational instability, and what to look at instead.">
   <Nav />
@@ -51,36 +43,12 @@ import { siteConfig } from "../../../config/site";
           <p>Before you open a new headcount requisition, invest two weeks in understanding where the work actually goes. Map the flow of incidents, requests, and changes through your team. Identify the bottleneck functions. Measure the cognitive load distribution. In almost every case, the right intervention is not "hire more people." It is "redesign the structure so the people you have can do their best work without burning out."</p>
         </div>
 
-        <!-- ─── Extended research section ────────────────────────────── -->
-        <!-- Remove this entire block if the post has no related paper    -->
-
-        <div class="post__paper">
-          <div class="post__paper-inner">
-            <p class="label-eyebrow" style="color: var(--ember);">Extended research</p>
-            <h2 style="font-family: var(--font-display); font-size: 1.375rem; margin-bottom: 0.75rem;">Mapping Cognitive Load in Engineering Teams</h2>
-            <p style="font-size: 0.9375rem; line-height: 1.7; color: var(--muted-foreground); margin-bottom: 1.5rem;">A framework for identifying, measuring, and redistributing cognitive load across team topologies. Includes assessment templates, interview protocols, and intervention prioritization matrices. 22 pages.</p>
-
-            <form class="post__paper-form" action={`mailto:${siteConfig.email}`} method="post" enctype="text/plain">
-              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; align-items: end;">
-                <div class="form-field">
-                  <label for="paper-name">Name</label>
-                  <input id="paper-name" name="name" type="text" required />
-                </div>
-                <div class="form-field">
-                  <label for="paper-email">Email</label>
-                  <input id="paper-email" name="email" type="email" required />
-                </div>
-              </div>
-              <input type="hidden" name="request" value="Mapping Cognitive Load in Engineering Teams" />
-              <div style="display: flex; gap: 1rem; align-items: center; margin-top: 1rem;">
-                <button class="form-button" type="submit">Download <span aria-hidden="true">→</span></button>
-                <span style="font-size: 0.8125rem; color: var(--muted);">PDF · 22 pages · No spam</span>
-              </div>
-            </form>
-          </div>
-        </div>
-        <!-- ─── End extended research ────────────────────────────────── -->
-
+        <!-- Research paper gate. Remove if post has no related paper. -->
+        <ResearchPaperForm
+          title="Mapping Cognitive Load in Engineering Teams"
+          description="A framework for identifying, measuring, and redistributing cognitive load across team topologies. Includes assessment templates, interview protocols, and intervention prioritization matrices. 22 pages."
+          pageCount="22 pages"
+        />
       </div>
     </article>
   </main>

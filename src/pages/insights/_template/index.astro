@@ -1,0 +1,51 @@
+---
+# To create a new blog post:
+# 1. Copy this folder to src/pages/insights/your-post-slug/
+# 2. Rename this file to index.astro
+# 3. Update the title and description below
+# 4. Replace the content between <p> tags
+# 5. Add or remove the ResearchPaperForm component
+
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import Footer from "../../../components/Footer.astro";
+import Nav from "../../../components/Nav.astro";
+import ResearchPaperForm from "../../../components/ResearchPaperForm.astro";
+---
+
+<BaseLayout title="Post Title" description="Short summary for search results.">
+  <Nav />
+
+  <main id="main">
+    <article class="post">
+      <div class="container">
+        <div class="post__header">
+          <p class="label-eyebrow">Blog · X min read</p>
+          <h1 class="display post__title">Post Title</h1>
+          <p class="post__meta">Month Year</p>
+        </div>
+
+        <div class="post__content">
+          <p class="post__lead">Lead paragraph — one sentence that hooks the reader.</p>
+
+          <p>First paragraph of content.</p>
+
+          <h2>Section heading</h2>
+
+          <p>More paragraphs. Use <strong>bold</strong> for emphasis. Use <code>&lt;h2&gt;</code> for section headings.</p>
+        </div>
+
+        <!--
+          Remove the ResearchPaperForm block below if this post has
+          no associated whitepaper or extended research.
+        -->
+        <ResearchPaperForm
+          title="Research Paper Title"
+          description="One-sentence description of the paper."
+          pageCount="X pages"
+        />
+      </div>
+    </article>
+  </main>
+
+  <Footer />
+</BaseLayout>
