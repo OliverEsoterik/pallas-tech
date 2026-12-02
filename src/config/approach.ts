@@ -32,22 +32,22 @@ export const approachContent = {
     },
     {
       number: "04",
-      title: "Enable",
+      title: "Govern",
       timeframe: "Weeks 5\u201312",
-      description: "Coach the team through initial implementation. Help with hiring. Review decisions. Be the strategic backstop while they build muscle. We don't take over delivery \u2014 we make your team better at it.",
-      output: "Capability transfer \u2014 measured by: can they run without us?",
+      description: "Strategic oversight during implementation. Govern external partners, review architectural and operational decisions, provide decision support to leadership. We do not manage the work \u2014 we ensure the design is executed with integrity and the team builds the capability to sustain it.",
+      output: "Implementation governance \u2014 strategic alignment and quality assurance",
     },
     {
       number: "05",
       title: "Step Back",
       timeframe: "Ongoing",
-      description: "Reduce engagement to a check-in cadence \u2014 monthly or quarterly. You own the operations. The goal was never to keep you dependent; it was to make you self-sufficient.",
+      description: "Reduce engagement to a structured check-in cadence \u2014 monthly or quarterly. You own the operations. Independence is not an afterthought; it is the design constraint from day one.",
       output: "Your team, independently running the operating model",
     },
   ],
   principle: {
     heading: "Every engagement has an exit condition.",
-    body: "The goal is not to keep the client dependent. It's to make them self-sufficient. When we step back, you should be able to run without us. That's how we know it worked.",
+    body: "Independence is not an afterthought. It is built into the engagement model from day one. When we step back, your team runs the operating model without us. That is the only outcome that matters.",
   },
 } as const;
 

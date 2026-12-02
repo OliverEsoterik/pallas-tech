@@ -145,15 +145,15 @@ export const servicesContent = {
       },
       {
         number: "03",
-        title: "Enable",
+        title: "Govern",
         description:
-          "Coach your team through implementation. Help with hiring. Review decisions. We do not take over delivery \u2014 we make your team better at it.",
+          "Strategic oversight during implementation. Govern external partners, review architectural decisions, provide decision support to leadership. We do not manage the work — we ensure the design is executed with integrity.",
       },
       {
         number: "04",
         title: "Step Back",
         description:
-          "Reduce to check-in cadence. You own the operations. Every engagement has an exit condition built in from day one.",
+          "Reduce to a structured check-in cadence. You own the operations. Independence is built into the engagement model from day one.",
       },
     ],
     cta: "Every engagement starts with a conversation. No pitch, no deck \u2014 just a discussion about what is breaking and whether we can help.",
