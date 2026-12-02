@@ -3,10 +3,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import Footer from "../components/Footer.astro";
 import Nav from "../components/Nav.astro";
 import { siteConfig } from "../config/site";
-import { servicesContent } from "../config/services";
 import { approachContent } from "../config/approach";
-
-const featuredPractices = servicesContent.practices.slice(0, 5);
 
 const siteUrl = Astro.site ?? new URL("http://localhost:4321");
 
@@ -82,17 +79,8 @@ const structuredData = {
         <div class="text-block reveal reveal-delay-1">
           <p>Five practice areas spanning the full lifecycle of operational architecture — from M&A diligence to platform strategy to regulatory compliance. Each is grounded in technical reality, not management theory.</p>
           <div class="hero-actions" style="margin-top: 2rem;">
-            <a class="button-link" href="/services">View practice areas <span aria-hidden="true">-></span></a>
+            <a class="button-link" href="/services">View practice areas <span aria-hidden="true">→</span></a>
           </div>
-        </div>
-
-        <div class="practice-teaser-grid">
-          {featuredPractices.map((practice) => (
-            <a href="/services" class="practice-teaser reveal">
-              <span class="practice-teaser__number">{practice.number}</span>
-              <h3 class="practice-teaser__title">{practice.title}</h3>
-            </a>
-          ))}
         </div>
       </div>
     </section>
@@ -111,18 +99,8 @@ const structuredData = {
         <div class="text-block reveal reveal-delay-1">
           <p>{approachContent.intro.body}</p>
           <div class="hero-actions" style="margin-top: 2rem;">
-            <a class="button-link" href="/approach">Read the full method <span aria-hidden="true">-></span></a>
+            <a class="button-link" href="/approach">Read the full method <span aria-hidden="true">→</span></a>
           </div>
-        </div>
-
-        <div style="margin-top: 3rem;">
-          {approachContent.phases.slice(0, 3).map((phase) => (
-            <div class="course reveal" style="margin-bottom: 2rem;">
-              <span class="course-number">{phase.number}</span>
-              <h3>{phase.title} <span class="display-italic" style="color: var(--ember); font-size: 0.9rem;">{phase.timeframe}</span></h3>
-              <p>{phase.description}</p>
-            </div>
-          ))}
         </div>
       </div>
     </section>
