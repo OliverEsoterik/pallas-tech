@@ -1,51 +1,27 @@
 export const siteConfig = {
-  name: "Ombra",
-  title: "Ombra - A Restaurant by Elia Marchetti",
+  name: "Pallas Technology",
+  tagline: "Resilient operations, built on strategy.",
+  title: "Pallas Technology — Operations Strategy Consultancy",
   description:
-    "Ombra is a two-Michelin-star tasting counter in the old quarter. Twelve seats, one fire, one season at a time.",
+    "Pallas Technology architects resilient operational foundations for engineering organizations. Diagnosing what's broken, designing realistic operating models, and enabling your team to sustain them.",
   locale: "en_US",
   defaultImage: "/og.png",
-  address: {
-    street: "No. 14 Vico dei Fonditori",
-    locality: "Milan",
-    postalCode: "20121",
-    country: "Italy",
-  },
-  phone: "+39 02 4477 0014",
-  email: "house@ombra.rest",
+  email: "hello@pallas-tech.com",
   nav: [
-    { label: "Concept", href: "#concept" },
-    { label: "Menu", href: "#menu" },
-    { label: "Chef", href: "#chef" },
-    { label: "Sala", href: "#interior" },
+    { label: "Home", href: "/" },
+    { label: "Services", href: "/services" },
+    { label: "Approach", href: "/approach" },
+    { label: "About", href: "/about" },
+    { label: "Insights", href: "/insights" },
+    { label: "Contact", href: "/contact" },
   ],
-  reservation: {
-    formAction: "mailto:house@ombra.rest",
-    method: "post",
-    note: "Replace the mailto action with your booking provider, form endpoint, or server action when going live.",
-  },
-  hours: {
-    serviceDays: "Wed - Sat",
-    seatings: "19:30 and 21:45",
-    closed: "Sun, Mon, Tue",
-    schema: {
-      dayOfWeek: ["Wednesday", "Thursday", "Friday", "Saturday"],
-      opens: "19:30",
-      closes: "23:45",
-    },
-  },
-  restaurant: {
-    priceRange: "EUR245",
-    cuisine: ["Italian", "Seasonal tasting menu", "Wood-fired"],
-  },
+  social: [
+    { label: "LinkedIn", href: "https://www.linkedin.com/" },
+    { label: "GitHub", href: "https://github.com/" },
+  ],
   effects: {
     reveal: true,
   },
-  social: [
-    { label: "Instagram", href: "https://www.instagram.com/" },
-    { label: "Journal", href: "https://substack.com/" },
-    { label: "Spotify", href: "https://open.spotify.com/" },
-  ],
 } as const;
 
 export type SiteConfig = typeof siteConfig;
