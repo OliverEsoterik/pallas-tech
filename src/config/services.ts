@@ -129,31 +129,31 @@ export const servicesContent = {
   approach: {
     heading: "How any engagement works.",
     description:
-      "Every practice area follows the same delivery approach. The scope varies, the structure does not.",
+      "Every engagement follows a consistent methodological arc \u2014 from analysis through architecture and governance to independence. The depth varies with the scope; the structure does not.",
     phases: [
       {
         number: "01",
-        title: "Diagnose",
+        title: "Analyze",
         description:
-          "Structured interviews, system observation, data analysis. We identify the 2\u20133 highest-leverage interventions before we propose any solution.",
+          "Structured discovery and assessment. We map the current operating model, identify root causes, and isolate the 2\u20133 interventions with the highest leverage \u2014 before recommending any course of action.",
       },
       {
         number: "02",
-        title: "Design",
+        title: "Architect",
         description:
-          "Target operating model, roadmap, sourcing architecture, governance framework. Concrete artifacts designed for execution: operating model documents, transition roadmaps, governance frameworks, and decision matrices.",
+          "Target operating model, transition roadmap, governance framework. Concrete deliverables designed for execution \u2014 operating model documents, roadmaps, decision matrices \u2014 not presentation decks.",
       },
       {
         number: "03",
         title: "Govern",
         description:
-          "Strategic oversight during implementation. Govern external partners, review architectural decisions, provide decision support to leadership. We ensure the design is executed with integrity and the team builds the capability to sustain it.",
+          "Strategic oversight during implementation. Review decisions, govern external partners, provide decision support to leadership. We ensure the design is executed with integrity while your team builds the capability to sustain it.",
       },
       {
         number: "04",
         title: "Step Back",
         description:
-          "Reduce to a structured check-in cadence. You own the operations. Independence is built into the engagement model from day one.",
+          "Structured check-in cadence. You own the operations. Independence is not an afterthought \u2014 it is the design constraint from the outset.",
       },
     ],
     cta: "Every engagement begins with a structured conversation. We assess the situation, evaluate alignment, and recommend a clear next step \u2014 without obligation.",
