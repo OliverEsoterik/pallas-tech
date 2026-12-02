@@ -2,7 +2,7 @@ export const approachContent = {
   hero: {
     eyebrow: "The Pallas Method",
     title: "An engineering framework for operational architecture.",
-    body: "Architect. Govern. Exit. The goal is your independence.",
+    body: "Analyze. Architect. Govern. The goal is your independence.",
   },
   intro: {
     heading: "Why a method?",
