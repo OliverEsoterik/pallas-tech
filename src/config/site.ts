@@ -13,7 +13,6 @@ export const siteConfig = {
     { label: "Approach", href: "/approach" },
     { label: "About", href: "/about" },
     { label: "Insights", href: "/insights" },
-    { label: "Contact", href: "/contact" },
   ],
   social: [
     { label: "LinkedIn", href: "https://www.linkedin.com/" },
