@@ -1,0 +1,75 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Footer from "../../components/Footer.astro";
+import Nav from "../../components/Nav.astro";
+import { siteConfig } from "../../config/site";
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: siteConfig.name,
+  description: siteConfig.description,
+  url: new URL(Astro.url.pathname, Astro.site ?? new URL("http://localhost:4321")).href,
+  email: siteConfig.email,
+};
+---
+
+<BaseLayout title="Contact" description="Get in touch with Pallas Technology to discuss your operations strategy needs." structuredData={structuredData}>
+  <Nav />
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="label-eyebrow reveal">Contact</p>
+        <h1 class="display reveal reveal-delay-1">Let's talk about what's not working.</h1>
+        <p class="reveal reveal-delay-2">Every engagement starts with a conversation. No pitch, no sales deck — just a discussion about what's breaking and whether we can help.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container section-grid">
+        <div class="section-kicker">
+          <p class="label-eyebrow reveal">Send a message</p>
+        </div>
+        <div class="reveal">
+          <form class="contact-form" action={`mailto:${siteConfig.email}`} method="post" enctype="text/plain">
+            <div class="form-field">
+              <label for="name">Name <span aria-hidden="true">*</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" required />
+            </div>
+            <div class="form-field">
+              <label for="email">Email <span aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+            </div>
+            <div class="form-field">
+              <label for="company">Company</label>
+              <input id="company" name="company" type="text" autocomplete="organization" />
+            </div>
+            <div class="form-field form-field--full">
+              <label for="message">What's on your mind? <span aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="5" required placeholder="Tell me about your situation — what's breaking, what you've tried, what success looks like."></textarea>
+            </div>
+            <button class="form-button" type="submit">Send message <span aria-hidden="true">→</span></button>
+          </form>
+          <p style="margin-top: 1.5rem; font-size: 0.8125rem; color: var(--muted);">Or send an email directly to <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section surface-section">
+      <div class="container section-grid">
+        <div class="section-kicker">
+          <p class="label-eyebrow reveal">Prefer a call?</p>
+        </div>
+        <div class="text-block reveal">
+          <p>Book a 30-minute introduction call to discuss your situation. No commitment, no sales pitch — just a conversation about whether Pallas Technology is the right fit for what you need.</p>
+          <div class="hero-actions" style="margin-top: 2rem;">
+            <a class="button-link button-link--outline" href="#" style="pointer-events: none; opacity: 0.5;">Calendar link coming soon</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</BaseLayout>

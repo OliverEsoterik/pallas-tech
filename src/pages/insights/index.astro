@@ -1,0 +1,70 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Footer from "../../components/Footer.astro";
+import Nav from "../../components/Nav.astro";
+import { siteConfig } from "../../config/site";
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: siteConfig.name,
+  description: siteConfig.description,
+  url: new URL(Astro.url.pathname, Astro.site ?? new URL("http://localhost:4321")).href,
+  email: siteConfig.email,
+};
+---
+
+<BaseLayout title="Insights" description="Thoughts on operations strategy, team dynamics, and building resilient systems." structuredData={structuredData}>
+  <Nav />
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="label-eyebrow reveal">Insights</p>
+        <h1 class="display reveal reveal-delay-1">Thoughts on operations.</h1>
+        <p class="reveal reveal-delay-2">Practical posts on operations strategy, team dynamics, and building resilient systems — plus longer research pieces.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container section-grid">
+        <div class="section-kicker">
+          <p class="label-eyebrow reveal">Blog</p>
+        </div>
+        <div>
+          <p class="reveal" style="color: var(--muted-foreground); margin-bottom: 2rem;">Posts coming soon. Topics will include operational debt, sourcing strategy, team topology, and the real cost of firefighting.</p>
+          <div class="insights-list reveal">
+            <div class="insight-card" style="opacity: 0.5;">
+              <p class="label-eyebrow">Coming soon</p>
+              <h3>Your team isn't overloaded — it's structurally misaligned</h3>
+              <p>Why adding headcount rarely fixes operational instability, and what to look at instead.</p>
+            </div>
+            <div class="insight-card" style="opacity: 0.5;">
+              <p class="label-eyebrow">Coming soon</p>
+              <h3>How to convince your CFO that operations debt is real debt</h3>
+              <p>Framing technical and operational debt in the language your leadership team understands.</p>
+            </div>
+            <div class="insight-card" style="opacity: 0.5;">
+              <p class="label-eyebrow">Coming soon</p>
+              <h3>Three signs you're about to sign a bad sourcing contract</h3>
+              <p>Red flags in vendor agreements that will cost you in year two — and how to negotiate around them.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section surface-section">
+      <div class="container section-grid">
+        <div class="section-kicker">
+          <p class="label-eyebrow reveal">Research</p>
+        </div>
+        <div class="reveal">
+          <p style="color: var(--muted-foreground);">Published research and frameworks. Links and abstracts will appear here as papers are published.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</BaseLayout>

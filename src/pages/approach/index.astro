@@ -1,0 +1,76 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Footer from "../../components/Footer.astro";
+import Nav from "../../components/Nav.astro";
+import { siteConfig } from "../../config/site";
+import { approachContent } from "../../config/approach";
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: siteConfig.name,
+  description: siteConfig.description,
+  url: new URL(Astro.url.pathname, Astro.site ?? new URL("http://localhost:4321")).href,
+  email: siteConfig.email,
+};
+---
+
+<BaseLayout title="Approach" description={approachContent.hero.body} structuredData={structuredData}>
+  <Nav />
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="label-eyebrow reveal">{approachContent.hero.eyebrow}</p>
+        <h1 class="display reveal reveal-delay-1">{approachContent.hero.title}</h1>
+        <p class="reveal reveal-delay-2">{approachContent.hero.body}</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container section-grid">
+        <div class="section-kicker">
+          <p class="label-eyebrow reveal">Why a method?</p>
+        </div>
+        <div class="text-block reveal">
+          <p>{approachContent.intro.body}</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section surface-section">
+      <div class="container">
+        <div style="max-width: 48rem;">
+          {approachContent.phases.map((phase) => (
+            <div class="phase reveal">
+              <div class="phase-number">{phase.number}</div>
+              <div>
+                <h2 class="phase-title">{phase.title}</h2>
+                <p class="phase-meta">{phase.timeframe}</p>
+                <p class="phase-description">{phase.description}</p>
+                <p class="phase-output"><strong>Output:</strong> {phase.output}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container section-grid">
+        <div class="section-kicker">
+          <p class="label-eyebrow reveal">The goal</p>
+        </div>
+        <div class="text-block reveal">
+          <h2 class="display" style="margin-bottom: 1.5rem;">{approachContent.principle.heading}</h2>
+          <p>{approachContent.principle.body}</p>
+          <div class="hero-actions" style="margin-top: 2rem;">
+            <a class="button-link" href="/contact">Start the conversation <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</BaseLayout>

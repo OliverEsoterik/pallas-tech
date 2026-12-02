@@ -1,0 +1,123 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Footer from "../../components/Footer.astro";
+import Nav from "../../components/Nav.astro";
+import { siteConfig } from "../../config/site";
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: siteConfig.name,
+  description: siteConfig.description,
+  url: new URL(Astro.url.pathname, Astro.site ?? new URL("http://localhost:4321")).href,
+  email: siteConfig.email,
+};
+---
+
+<BaseLayout title="Work With Me" description="Who Pallas Technology is for — and who it's not for." structuredData={structuredData}>
+  <Nav />
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="label-eyebrow reveal">Work With Me</p>
+        <h1 class="display reveal reveal-delay-1">This is for a specific kind of leader.</h1>
+        <p class="reveal reveal-delay-2">Not every engagement is a fit. Here's who I can actually help — and who should look elsewhere.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container section-grid">
+        <div class="section-kicker">
+          <p class="label-eyebrow reveal">Who this is for</p>
+        </div>
+        <div class="icp-section icp-for reveal">
+          <ul>
+            <li><strong>Engineering Directors</strong> and <strong>Heads of Infrastructure</strong> drowning in operational debt — your team is fighting fires instead of building, and you need a clear path out.</li>
+            <li><strong>CTOs</strong> and <strong>VP-level leaders</strong> who need an objective architect for their operations strategy — someone who can design the target state without selling you a team to build it.</li>
+            <li><strong>Growing companies</strong> (50–500 in technology) where the founders' technical debt is catching up and you need a strategic operator, not another manager.</li>
+            <li><strong>IT leaders</strong> who want to build internal capability rather than increase vendor dependency — you believe your team can do this, they just need the blueprint and the coaching.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section surface-section">
+      <div class="container section-grid">
+        <div class="section-kicker">
+          <p class="label-eyebrow reveal">Who this is NOT for</p>
+        </div>
+        <div class="icp-section icp-not-for reveal">
+          <ul>
+            <li><strong>Companies looking for implementation partners or staff augmentation.</strong> I don't staff projects. I architect operating models and enable your team to execute.</li>
+            <li><strong>Organizations that want a prime contractor to manage offshoring.</strong> I don't mark up subcontractors. If you need a body shop, there are better options.</li>
+            <li><strong>Teams not willing to invest in their own capability.</strong> If the goal is to stay dependent on external consultants indefinitely, this isn't the right model.</li>
+            <li><strong>One-off problem solvers.</strong> Pallas Technology works in engagements, not hourly consulting. The minimum engagement is a Diagnostic Deep-Dive (1–2 weeks).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container section-grid">
+        <div class="section-kicker">
+          <p class="label-eyebrow reveal">Engagement models</p>
+        </div>
+        <div class="reveal">
+          <table style="width: 100%; border-collapse: collapse; font-size: 0.9375rem;">
+            <thead>
+              <tr style="border-bottom: 1px solid var(--border);">
+                <th style="text-align: left; padding: 0.75rem 1rem; font-weight: 600; color: var(--foreground);">Type</th>
+                <th style="text-align: left; padding: 0.75rem 1rem; font-weight: 600; color: var(--foreground);">Duration</th>
+                <th style="text-align: left; padding: 0.75rem 1rem; font-weight: 600; color: var(--foreground);">Range</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom: 1px solid var(--border);">
+                <td style="padding: 0.75rem 1rem; color: var(--ember);">Diagnostic Deep-Dive</td>
+                <td style="padding: 0.75rem 1rem; color: var(--muted-foreground);">1–2 weeks</td>
+                <td style="padding: 0.75rem 1rem; color: var(--muted-foreground);">€5k–€10k</td>
+              </tr>
+              <tr style="border-bottom: 1px solid var(--border);">
+                <td style="padding: 0.75rem 1rem; color: var(--ember);">Strategy Engagement</td>
+                <td style="padding: 0.75rem 1rem; color: var(--muted-foreground);">4–8 weeks</td>
+                <td style="padding: 0.75rem 1rem; color: var(--muted-foreground);">€20k–€40k</td>
+              </tr>
+              <tr style="border-bottom: 1px solid var(--border);">
+                <td style="padding: 0.75rem 1rem; color: var(--ember);">Advisory Retainer</td>
+                <td style="padding: 0.75rem 1rem; color: var(--muted-foreground);">3–6 months</td>
+                <td style="padding: 0.75rem 1rem; color: var(--muted-foreground);">€10k–€20k/mo</td>
+              </tr>
+              <tr>
+                <td style="padding: 0.75rem 1rem; color: var(--ember);">Fractional Head of Ops</td>
+                <td style="padding: 0.75rem 1rem; color: var(--muted-foreground);">6–12 months</td>
+                <td style="padding: 0.75rem 1rem; color: var(--muted-foreground);">€15k–€25k/mo</td>
+              </tr>
+            </tbody>
+          </table>
+          <p style="margin-top: 1.5rem; font-size: 0.8125rem; color: var(--muted);">Prices are indicative. Final pricing depends on scope, complexity, and engagement duration.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section surface-section">
+      <div class="container section-grid">
+        <div class="section-kicker">
+          <p class="label-eyebrow reveal">Next step</p>
+        </div>
+        <h2 class="section-heading display reveal">
+          Sound like<br />
+          <span class="display-italic" style="color: var(--ember);">the right fit?</span>
+        </h2>
+        <div class="text-block reveal reveal-delay-1">
+          <p>Every engagement starts with a conversation. No pitch, no sales deck — just a discussion about what's breaking and whether we can help.</p>
+          <div class="hero-actions" style="margin-top: 2rem;">
+            <a class="button-link" href="/contact">Get in touch <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</BaseLayout>
