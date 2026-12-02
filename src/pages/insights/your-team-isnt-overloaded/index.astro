@@ -1,0 +1,89 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import Footer from "../../../components/Footer.astro";
+import Nav from "../../../components/Nav.astro";
+import { siteConfig } from "../../../config/site";
+---
+
+<!--
+  TO CREATE A NEW BLOG POST:
+  1. Copy this file to src/pages/insights/your-post-slug/index.astro
+  2. Change the title and description in the frontmatter above
+  3. Replace the content below with your post
+  4. Add or remove the research paper section at the bottom
+-->
+
+<BaseLayout title="Your team isn't overloaded — it's structurally misaligned" description="Why adding headcount rarely fixes operational instability, and what to look at instead.">
+  <Nav />
+
+  <main id="main">
+    <article class="post">
+      <div class="container">
+        <div class="post__header">
+          <p class="label-eyebrow">Blog · 15 min read</p>
+          <h1 class="display post__title">Your team isn't overloaded — it's structurally misaligned</h1>
+          <p class="post__meta">December 2025</p>
+        </div>
+
+        <div class="post__content">
+          <p class="post__lead">Every overloaded engineering team I have worked with believes their problem is headcount. They are wrong — almost every time. The problem is almost never that the team has too much work. It is that the work flows through a structure not designed to handle it.</p>
+
+          <p>This is not a theoretical distinction. It determines whether you hire three more people and remain in the same chaos six months later, or whether you redesign the operating model and absorb the same workload with the same team.</p>
+
+          <h2>The headcount reflex</h2>
+
+          <p>When incidents are rising, delivery velocity is falling, and the team is visibly exhausted, the natural response is to hire. More engineers means more capacity, and more capacity means less pressure on the system. This logic is seductive because it is true at the limit — but false at the margin.</p>
+
+          <p>The problem is that an overloaded team is rarely overloaded uniformly. The workload distribution is almost always skewed: a small number of bottleneck functions absorb a disproportionate share of the cognitive load. Adding headcount adds capacity to the team as a whole, but unless the new hires are specifically injected into the bottleneck functions, they will not reduce the pressure on the constrained resources.</p>
+
+          <h2>What to look at instead</h2>
+
+          <p>The structural causes of overload typically fall into three categories.</p>
+
+          <p><strong>Team topology.</strong> Are teams aligned to the systems they own, or are dependencies spread across arbitrary organizational boundaries? A team that depends on three other teams to ship a single change is not overloaded — it is structurally blocked.</p>
+
+          <p><strong>Escalation architecture.</strong> Where do incidents and decisions escalate when they cannot be resolved at the team level? If every escalation reaches the same two senior engineers, those engineers are a structural bottleneck regardless of team size.</p>
+
+          <p><strong>Operational debt.</strong> How much of the team's capacity is consumed by work that should not need to be done — manual deployment steps, undocumented runbooks, recurring incidents with no root cause analysis? Paying down operational debt is usually the highest-leverage intervention because it compounds.</p>
+
+          <h2>What this means for how you engage</h2>
+
+          <p>Before you open a new headcount requisition, invest two weeks in understanding where the work actually goes. Map the flow of incidents, requests, and changes through your team. Identify the bottleneck functions. Measure the cognitive load distribution. In almost every case, the right intervention is not "hire more people." It is "redesign the structure so the people you have can do their best work without burning out."</p>
+        </div>
+
+        <!-- ─── Extended research section ────────────────────────────── -->
+        <!-- Remove this entire block if the post has no related paper    -->
+
+        <div class="post__paper">
+          <div class="post__paper-inner">
+            <p class="label-eyebrow" style="color: var(--ember);">Extended research</p>
+            <h2 style="font-family: var(--font-display); font-size: 1.375rem; margin-bottom: 0.75rem;">Mapping Cognitive Load in Engineering Teams</h2>
+            <p style="font-size: 0.9375rem; line-height: 1.7; color: var(--muted-foreground); margin-bottom: 1.5rem;">A framework for identifying, measuring, and redistributing cognitive load across team topologies. Includes assessment templates, interview protocols, and intervention prioritization matrices. 22 pages.</p>
+
+            <form class="post__paper-form" action={`mailto:${siteConfig.email}`} method="post" enctype="text/plain">
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; align-items: end;">
+                <div class="form-field">
+                  <label for="paper-name">Name</label>
+                  <input id="paper-name" name="name" type="text" required />
+                </div>
+                <div class="form-field">
+                  <label for="paper-email">Email</label>
+                  <input id="paper-email" name="email" type="email" required />
+                </div>
+              </div>
+              <input type="hidden" name="request" value="Mapping Cognitive Load in Engineering Teams" />
+              <div style="display: flex; gap: 1rem; align-items: center; margin-top: 1rem;">
+                <button class="form-button" type="submit">Download <span aria-hidden="true">→</span></button>
+                <span style="font-size: 0.8125rem; color: var(--muted);">PDF · 22 pages · No spam</span>
+              </div>
+            </form>
+          </div>
+        </div>
+        <!-- ─── End extended research ────────────────────────────────── -->
+
+      </div>
+    </article>
+  </main>
+
+  <Footer />
+</BaseLayout>
