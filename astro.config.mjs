@@ -2,7 +2,7 @@ import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 
 export default defineConfig({
-  site: "https://ombra-astro.vercel.app",
+  site: "http://localhost:4321",
   trailingSlash: "never",
   integrations: [sitemap()],
   image: {

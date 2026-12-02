@@ -1,26 +1,20 @@
 {
-  "name": "ombra-astro-theme",
-  "version": "1.1.0",
-  "description": "A dark, editorial Astro restaurant theme for tasting counters, chefs, supper clubs, and hospitality concepts.",
+  "name": "pallas-tech",
+  "version": "1.0.0",
+  "description": "Pallas Technology — Boutique operations strategy consultancy. Resilient operations, built on strategy.",
   "type": "module",
   "license": "MIT",
-  "author": "Andrei Alba",
-  "homepage": "https://ombra-astro.vercel.app",
+  "author": "Oliver <oliver@pallas-tech.com>",
+  "homepage": "https://pallas-tech.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/andreialba/ombra.git"
-  },
-  "bugs": {
-    "url": "https://github.com/andreialba/ombra/issues"
+    "url": ""
   },
   "keywords": [
     "astro",
-    "astro-theme",
-    "astro-template",
-    "restaurant",
-    "hospitality",
-    "seo",
-    "static-site"
+    "consulting",
+    "operations-strategy",
+    "professional-services"
   ],
   "scripts": {
     "dev": "astro dev",
@@ -29,13 +23,6 @@
     "check": "astro check",
     "format": "prettier --write ."
   },
-  "files": [
-    "astro.config.mjs",
-    "preview.webp",
-    "public",
-    "src",
-    "tsconfig.json"
-  ],
   "dependencies": {
     "@astrojs/sitemap": "^3.7.3",
     "@fontsource/cormorant-garamond": "^5.2.11",
@@ -47,9 +34,6 @@
     "@astrojs/check": "^0.9.9",
     "prettier": "^3.8.4",
     "typescript": "^6.0.3"
-  },
-  "overrides": {
-    "yaml": "^2.9.0"
   },
   "engines": {
     "node": ">=22.12.0"
