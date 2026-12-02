@@ -2,7 +2,7 @@ export const servicesContent = {
   hero: {
     eyebrow: "Services",
     title: "Strategic advisory for the most demanding operational environments.",
-    body: "Five practice areas spanning the full lifecycle of operational architecture — from M&A diligence to platform strategy to regulatory compliance. Each engagement is grounded in technical reality, not management theory.",
+    body: "Five practice areas spanning the full lifecycle of operational architecture — from M&A diligence to platform strategy to regulatory compliance. Each engagement is grounded in production reality and rigorous strategic methodology.",
   },
   practices: [
     {
