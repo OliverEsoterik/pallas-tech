@@ -6,7 +6,7 @@ export const approachContent = {
   },
   intro: {
     heading: "Why a method?",
-    body: "Most consultancies sell you a target state and leave you to figure out how to get there. The Pallas Method is different: it's an engineering framework for operational architecture. Each phase produces a concrete output, and together they form a coherent path from where you are to where you need to be \u2014 with your team in control the entire way.",
+    body: "The Pallas Method is an engineering framework for operational architecture. It replaces the conventional consulting lifecycle \u2014 assess, recommend, exit \u2014 with a structured, phase-gated approach designed to produce measurable outcomes and durable capability transfer. Each phase has a defined input, a concrete output, and a clear go/no-go decision before proceeding. Diagnosis precedes design. Design precedes execution. Execution precedes independence.",
   },
   phases: [
     {
