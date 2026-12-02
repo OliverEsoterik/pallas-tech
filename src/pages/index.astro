@@ -4,8 +4,10 @@ import Footer from "../components/Footer.astro";
 import Nav from "../components/Nav.astro";
 import { siteConfig } from "../config/site";
 import { approachContent } from "../config/approach";
+import { siteBase } from "../config/base";
 
-const siteUrl = Astro.site ?? new URL("http://localhost:4321");
+const base = siteBase(Astro.site ?? "http://localhost:4321");
+const siteUrl = new URL(Astro.site ?? "http://localhost:4321");
 
 const structuredData = {
   "@context": "https://schema.org",
@@ -39,8 +41,8 @@ const structuredData = {
           <div class="hero-copy reveal reveal-delay-2">
             <p>Operational architecture for engineering organizations. From diagnostic to design to capability transfer — grounded in production systems experience and strategic methodology.</p>
             <div class="hero-actions">
-              <a class="button-link" href="/services">Explore services <span aria-hidden="true">→</span></a>
-              <a class="button-link button-link--outline" href="/approach">Our approach <span aria-hidden="true">→</span></a>
+              <a class="button-link" href={base + "/services"}>Explore services <span aria-hidden="true">→</span></a>
+              <a class="button-link button-link--outline" href={base + "/approach"}>Our approach <span aria-hidden="true">→</span></a>
             </div>
           </div>
         </div>
@@ -80,7 +82,7 @@ const structuredData = {
           <p>Pallas Technology operates across a range of interconnected practice areas — from pre-transaction technology diligence and IT financial management, through operating model design and cloud infrastructure strategy, to regulatory compliance and operational resilience. Each engagement is underpinned by the same methodological approach: diagnose before designing, design for the specific constraints of the organization, and enable the team to execute independently.</p>
           <p>What distinguishes Pallas Technology is the combination of strategic rigor and operational depth. The advice we provide is shaped by hands-on experience designing, building, and governing the systems our operating models describe — from platform architecture and cloud strategy to enterprise-grade infrastructure. This is not theoretical consulting. It is strategy developed by practitioners who have operated at the level they advise.</p>
           <div class="hero-actions" style="margin-top: 2rem;">
-            <a class="button-link" href="/services">View practice areas <span aria-hidden="true">→</span></a>
+            <a class="button-link" href={base + "/services"}>View practice areas <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
@@ -100,7 +102,7 @@ const structuredData = {
         <div class="text-block reveal reveal-delay-1">
           <p>{approachContent.intro.body}</p>
           <div class="hero-actions" style="margin-top: 2rem;">
-            <a class="button-link" href="/approach">Read the full method <span aria-hidden="true">→</span></a>
+            <a class="button-link" href={base + "/approach"}>Read the full method <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>

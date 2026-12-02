@@ -2,6 +2,7 @@
 import "../styles.css";
 import SeoHead from "../components/SeoHead.astro";
 import { siteConfig } from "../config/site";
+import { siteBase } from "../config/base";
 
 type Props = {
   title?: string;
@@ -12,6 +13,8 @@ type Props = {
 };
 
 const { title, description, image, structuredData, enableReveal = siteConfig.effects.reveal } = Astro.props;
+
+const _base = siteBase(Astro.site ?? "http://localhost:4321");
 ---
 
 <!doctype html>
@@ -20,7 +23,7 @@ const { title, description, image, structuredData, enableReveal = siteConfig.eff
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#17130f" />
-    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="icon" type="image/png" href={_base + "/favicon.png"} />
     {enableReveal && (
       <script is:inline>
         document.documentElement.classList.add("reveal-ready");

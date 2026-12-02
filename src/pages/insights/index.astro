@@ -3,6 +3,9 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import Footer from "../../components/Footer.astro";
 import Nav from "../../components/Nav.astro";
 import { siteConfig } from "../../config/site";
+import { siteBase } from "../../config/base";
+
+const base = siteBase(Astro.site ?? "http://localhost:4321");
 
 const structuredData = {
   "@context": "https://schema.org",
@@ -34,13 +37,13 @@ const structuredData = {
         <div>
           <p class="reveal" style="color: var(--muted-foreground); margin-bottom: 2rem;">Short, practical posts on operational architecture, team dynamics, and technology strategy. New writing published periodically.</p>
           <div class="insights-list reveal">
-            <a href="/insights/beyond-agility" class="insight-card">
+            <a href={base + "/insights/beyond-agility"} class="insight-card">
               <p class="label-eyebrow">Blog · 15 min read</p>
               <h3>Beyond Agility</h3>
               <p>Why agile adoption fails for operations teams — and how to automate your way out.</p>
               <span class="insight-card__cta">Read the post →</span>
             </a>
-            <a href="/insights/engineering-mgmt-playbook" class="insight-card">
+            <a href={base + "/insights/engineering-mgmt-playbook"} class="insight-card">
               <p class="label-eyebrow">Blog · 30 min read</p>
               <h3>An Engineering Management Playbook</h3>
               <p>Distilled practices from the most effective engineering managers in the world — from 1:1s and delegation to decision-making and conflict.</p>

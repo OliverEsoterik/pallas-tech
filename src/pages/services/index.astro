@@ -4,6 +4,9 @@ import Footer from "../../components/Footer.astro";
 import Nav from "../../components/Nav.astro";
 import { siteConfig } from "../../config/site";
 import { servicesContent } from "../../config/services";
+import { siteBase } from "../../config/base";
+
+const base = siteBase(Astro.site ?? "http://localhost:4321");
 
 const structuredData = {
   "@context": "https://schema.org",
@@ -105,7 +108,7 @@ const structuredData = {
         <div class="approach-cta reveal">
           <p>{servicesContent.approach.cta}</p>
           <div class="hero-actions" style="margin-top: 1.5rem;">
-            <a class="button-link" href="/contact">Book a call <span aria-hidden="true">→</span></a>
+            <a class="button-link" href={base + "/contact"}>Book a call <span aria-hidden="true">→</span></a>
             <a class="button-link button-link--outline" href={servicesContent.approach.link.href}>{servicesContent.approach.link.label}</a>
           </div>
         </div>

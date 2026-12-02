@@ -4,6 +4,9 @@ import Footer from "../../components/Footer.astro";
 import Nav from "../../components/Nav.astro";
 import { siteConfig } from "../../config/site";
 import { approachContent } from "../../config/approach";
+import { siteBase } from "../../config/base";
+
+const base = siteBase(Astro.site ?? "http://localhost:4321");
 
 const structuredData = {
   "@context": "https://schema.org",
@@ -65,7 +68,7 @@ const structuredData = {
           <h2 class="display" style="margin-bottom: 1.5rem;">{approachContent.principle.heading}</h2>
           <p>{approachContent.principle.body}</p>
           <div class="hero-actions" style="margin-top: 2rem;">
-            <a class="button-link" href="/contact">Start the conversation <span aria-hidden="true">→</span></a>
+            <a class="button-link" href={base + "/contact"}>Start the conversation <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
