@@ -7,28 +7,28 @@ const year = new Date().getFullYear();
 <footer class="site-footer">
   <div class="container footer-grid">
     <div class="footer-brand">
-      <strong>{siteConfig.name.toUpperCase()}</strong>
-      <p>{siteConfig.tagline}</p>
+      <strong>{siteConfig.name}</strong>
+      <p class="footer-tagline">{siteConfig.tagline}</p>
+    </div>
+
+    <div class="footer-col">
+      <p class="label-eyebrow">Navigate</p>
+      <ul class="footer-links">
+        {siteConfig.nav.map((item) => (
+          <li><a href={item.href}>{item.label}</a></li>
+        ))}
+      </ul>
     </div>
 
     <div class="footer-col">
       <p class="label-eyebrow">Contact</p>
       <p><a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a></p>
-    </div>
-
-    <div class="footer-col">
-      <p class="label-eyebrow">Services</p>
-      <ul>
-        <li><a href="/services">Diagnostic Deep-Dive</a></li>
-        <li><a href="/services">Operations Strategy</a></li>
-        <li><a href="/services">Capability Building</a></li>
-        <li><a href="/services">Fractional Head of Ops</a></li>
-      </ul>
+      <p class="footer-note">No recruiters. No agencies. No body shops.</p>
     </div>
 
     <div class="footer-col">
       <p class="label-eyebrow">Elsewhere</p>
-      <ul>
+      <ul class="footer-links">
         {siteConfig.social.map((item) => (
           <li><a href={item.href} target="_blank" rel="noreferrer">{item.label}</a></li>
         ))}
@@ -37,7 +37,7 @@ const year = new Date().getFullYear();
 
     <div class="footer-bottom">
       <p>&copy; {year} {siteConfig.name}. All rights reserved.</p>
-      <p><span class="ember-dot" aria-hidden="true"></span> Built for the long run.</p>
+      <p>Built on strategy. <span class="ember-dot" aria-hidden="true"></span></p>
     </div>
   </div>
 </footer>
