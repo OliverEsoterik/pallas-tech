@@ -129,25 +129,25 @@ export const servicesContent = {
   approach: {
     heading: "How any engagement works.",
     description:
-      "Every engagement follows a consistent methodological arc \u2014 from analysis through architecture and governance to independence. The depth varies with the scope; the structure does not.",
+      "Every engagement follows a consistent approach \u2014 from analysis through architecture and governance to independence. The depth varies with the scope; the structure does not.",
     phases: [
       {
         number: "01",
         title: "Analyze",
         description:
-          "Structured discovery and assessment. We map the current operating model, identify root causes, and isolate the 2\u20133 interventions with the highest leverage \u2014 before recommending any course of action.",
+          "Structured discovery and assessment. We map the current operating model, identify root causes, and isolate the 2\u20133 interventions with the highest leverage.",
       },
       {
         number: "02",
         title: "Architect",
         description:
-          "Target operating model, transition roadmap, governance framework. Concrete deliverables designed for execution \u2014 operating model documents, roadmaps, decision matrices \u2014 not presentation decks.",
+          "Target operating model, transition roadmap, governance framework. Concrete deliverables designed for execution \u2014 operating model documents, roadmaps, and decision matrices.",
       },
       {
         number: "03",
         title: "Govern",
         description:
-          "Strategic oversight during implementation. Review decisions, govern external partners, provide decision support to leadership. We ensure the design is executed with integrity while your team builds the capability to sustain it.",
+          "Strategic oversight during implementation. Review architectural and operational decisions, govern external partners, provide decision support to leadership. We ensure the design is executed with integrity while your team builds the capability to sustain it.",
       },
       {
         number: "04",
