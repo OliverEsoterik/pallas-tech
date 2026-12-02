@@ -22,25 +22,47 @@ const structuredData = {
     <section class="page-hero">
       <div class="container">
         <p class="label-eyebrow reveal">{servicesContent.hero.eyebrow}</p>
-        <h1 class="display reveal reveal-delay-1">{servicesContent.hero.title}</h1>
-        <p class="reveal reveal-delay-2">{servicesContent.hero.body}</p>
+        <h1 class="display reveal reveal-delay-1" style="max-width: 36rem;">{servicesContent.hero.title}</h1>
+        <p class="reveal reveal-delay-2" style="max-width: 32rem;">{servicesContent.hero.body}</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <div class="services-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
-          {servicesContent.services.map((service) => (
-            <article class="service-card reveal">
-              <h2 class="service-card__title">{service.title}</h2>
-              <p class="service-card__subtitle">{service.subtitle}</p>
-              <p class="service-card__description">{service.description}</p>
-              <ul class="service-card__features">
-                {service.features.map((feature) => (
-                  <li>{feature}</li>
+        <div class="profile-grid">
+          {servicesContent.profiles.map((profile) => (
+            <article class="profile-card reveal">
+              <div class="profile-card__header">
+                <div class="profile-card__icon" aria-hidden="true">{profile.icon}</div>
+                <div>
+                  <h2 class="profile-card__title">{profile.title}</h2>
+                  <p class="profile-card__subtitle">{profile.subtitle}</p>
+                </div>
+              </div>
+
+              <div class="profile-card__pain">
+                <p>{profile.pain}</p>
+              </div>
+
+              <ul class="profile-card__offerings">
+                {profile.offerings.map((offering) => (
+                  <li>
+                    <strong>{offering.title}</strong>
+                    <p>{offering.description}</p>
+                  </li>
                 ))}
               </ul>
-              <a class="service-card__cta" href="/contact">Enquire about this service <span aria-hidden="true">→</span></a>
+
+              <div class="profile-card__entry">
+                <p class="profile-card__entry-label">
+                  <span class="ember-dot" aria-hidden="true"></span>
+                  {profile.entryPoint.label}
+                </p>
+                <p class="profile-card__entry-detail">{profile.entryPoint.detail}</p>
+                <p class="profile-card__entry-desc">{profile.entryPoint.description}</p>
+              </div>
+
+              <a class="button-link" href="/contact">Book a diagnostic call <span aria-hidden="true">→</span></a>
             </article>
           ))}
         </div>
@@ -50,17 +72,14 @@ const structuredData = {
     <section class="section surface-section">
       <div class="container section-grid">
         <div class="section-kicker">
-          <p class="label-eyebrow reveal">Next step</p>
+          <p class="label-eyebrow reveal">How we work</p>
         </div>
-        <h2 class="section-heading display reveal">
-          Not sure which<br />
-          <span class="display-italic" style="color: var(--ember);">engagement fits?</span>
-        </h2>
-        <div class="text-block reveal reveal-delay-1">
-          <p>Every engagement starts with a conversation. We'll listen to what's breaking, assess where you are, and recommend the right starting point — no pitch, no obligation.</p>
-          <div class="hero-actions" style="margin-top: 2rem;">
-            <a class="button-link" href="/contact">Book a diagnostic call <span aria-hidden="true">→</span></a>
+        <div class="reveal">
+          <p style="font-size: 1.125rem; line-height: 1.8; color: var(--muted-foreground); margin-bottom: 1.5rem;">{servicesContent.howWeWork.body}</p>
+          <div style="background: var(--surface-2); border-left: 2px solid var(--ember); padding: 1.5rem 2rem; margin-bottom: 1.5rem;">
+            <p style="font-size: 1rem; line-height: 1.7; color: var(--foreground); font-style: italic;">{servicesContent.howWeWork.principle}</p>
           </div>
+          <a class="button-link button-link--outline" href={servicesContent.howWeWork.link.href}>{servicesContent.howWeWork.link.label}</a>
         </div>
       </div>
     </section>

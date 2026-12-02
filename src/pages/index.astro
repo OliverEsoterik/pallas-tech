@@ -6,6 +6,8 @@ import { siteConfig } from "../config/site";
 import { servicesContent } from "../config/services";
 import { approachContent } from "../config/approach";
 
+const featuredProfiles = servicesContent.profiles.slice(0, 2);
+
 const siteUrl = Astro.site ?? new URL("http://localhost:4321");
 
 const structuredData = {
@@ -78,21 +80,23 @@ const structuredData = {
         </h2>
 
         <div class="text-block reveal reveal-delay-1">
-          <p>Four engagement models, one methodology. Each designed for a specific stage of your operational maturity journey — from diagnostic to fractional leadership.</p>
+          <p>Four client profiles, one method. Whether you're overwhelmed by operations, squeezed on costs, navigating an acquisition, or planning a major infrastructure decision — there's a starting point designed for your situation.</p>
           <div class="hero-actions" style="margin-top: 2rem;">
-            <a class="button-link" href="/services">View all services <span aria-hidden="true">-></span></a>
+            <a class="button-link" href="/services">See which profile fits you <span aria-hidden="true">-></span></a>
           </div>
         </div>
 
-        <ol class="course-list" style="margin-top: 3rem;">
-          {servicesContent.services.slice(0, 2).map((service) => (
-            <li class="course reveal">
-              <span class="course-number"></span>
-              <h3>{service.title}</h3>
-              <p>{service.description}</p>
-            </li>
+        <div style="margin-top: 3rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+          {featuredProfiles.map((profile) => (
+            <div class="service-card reveal">
+              <div style="display: flex; align-items: flex-start; gap: 0.75rem; margin-bottom: 1rem;">
+                <div style="width: 2rem; height: 2rem; display: flex; align-items: center; justify-content: center; background: var(--surface-2); border: 1px solid var(--border); font-family: var(--font-sans); font-size: 0.675rem; font-weight: 700; color: var(--ember); flex-shrink: 0;">{profile.icon}</div>
+                <h3 style="font-family: var(--font-display); font-size: 1.125rem;">{profile.title}</h3>
+              </div>
+              <p style="font-size: 0.875rem; line-height: 1.7; color: var(--muted-foreground);">{profile.pain}</p>
+            </div>
           ))}
-        </ol>
+        </div>
       </div>
     </section>
 
