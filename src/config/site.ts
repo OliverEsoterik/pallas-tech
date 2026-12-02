@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Pallas Technology",
-  tagline: "Resilient operations, built on strategy.",
+  tagline: "Strategy for resilient operations.",
   title: "Pallas Technology — Operations Strategy Consultancy",
   description:
     "Pallas Technology architects resilient operational foundations for engineering organizations. Diagnosing what's broken, designing realistic operating models, and enabling your team to sustain them.",
