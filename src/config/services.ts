@@ -126,6 +126,29 @@ export const servicesContent = {
       engagement: "Starting point: Diagnostic Deep-Dive (1–2 weeks)",
     },
   ],
+  interim: {
+    heading: "Interim Leadership",
+    description:
+      "For organizations in transition — between CTOs, during restructuring, or scaling beyond current leadership capacity. Pallas Technology provides senior operational leadership on an interim basis, maintaining strategic continuity while the organization identifies the right long-term solution.",
+    note: "This is not staff augmentation. It is temporary strategic leadership with a defined handover plan and a predetermined exit condition. The engagement follows the same methodological principles as project-based work: diagnose the situation, provide governance and decision support, enable the team, and step back.",
+    services: [
+      {
+        title: "Interim Head of Operations / Fractional CTO",
+        description:
+          "Part-time strategic leadership for engineering organizations that need senior operational guidance but cannot justify or find a full-time hire. Includes decision support, team development, vendor governance, and executive communication.",
+      },
+      {
+        title: "Transition & Handover Leadership",
+        description:
+          "Bridging leadership during CTO or Head of Infrastructure transitions. Maintains operational continuity, stabilizes ongoing initiatives, and ensures a structured handover to the permanent hire.",
+      },
+    ],
+    engagement: "Monthly retainer · 3–12 months · €15k–€25k/month",
+    link: {
+      label: "Discuss interim leadership needs →",
+      href: "/contact",
+    },
+  },
   approach: {
     heading: "How any engagement works.",
     description:

@@ -54,6 +54,35 @@ const structuredData = {
       </div>
     </section>
 
+    <!-- Interim Leadership -->
+    <section class="section">
+      <div class="container">
+        <div class="section-intro">
+          <p class="label-eyebrow reveal">{servicesContent.interim.heading}</p>
+          <p class="section-intro__body reveal reveal-delay-1" style="margin-bottom: 0;">{servicesContent.interim.description}</p>
+        </div>
+
+        <div class="practice__services" style="margin-top: 2rem;">
+          {servicesContent.interim.services.map((service) => (
+            <div class="practice__service">
+              <h3 class="practice__service-title">{service.title}</h3>
+              <p class="practice__service-desc">{service.description}</p>
+            </div>
+          ))}
+        </div>
+
+        <p class="practice__engagement">{servicesContent.interim.engagement}</p>
+
+        <div class="principle-text" style="margin-top: 2rem; font-style: italic; color: var(--muted);">
+          <p>{servicesContent.interim.note}</p>
+        </div>
+
+        <div class="hero-actions" style="margin-top: 1.5rem;">
+          <a class="button-link" href={servicesContent.interim.link.href}>{servicesContent.interim.link.label}</a>
+        </div>
+      </div>
+    </section>
+
     <section class="section surface-section">
       <div class="container">
         <div class="section-intro">
