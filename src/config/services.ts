@@ -135,7 +135,7 @@ export const servicesContent = {
         number: "01",
         title: "Analyze",
         description:
-          "Structured discovery and assessment. We map the current operating model, identify root causes, and isolate the 2\u20133 interventions with the highest leverage.",
+          "Structured discovery and assessment. We map the current operating model, identify root causes, and isolate the interventions with the highest leverage.",
       },
       {
         number: "02",
