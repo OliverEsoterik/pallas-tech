@@ -9,6 +9,7 @@ const siteUrl = isProd
 
 export default defineConfig({
   site: siteUrl,
+  base: isProd ? "/pallas-tech" : "",
   trailingSlash: "never",
   integrations: [sitemap()],
   image: {
