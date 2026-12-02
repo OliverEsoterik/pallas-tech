@@ -790,16 +790,6 @@ blockquote {
   color: var(--muted-foreground);
 }
 
-.about-tech__pill {
-  display: inline-block;
-  padding: 0.375rem 0.875rem;
-  font-family: var(--font-sans);
-  font-size: 0.8125rem;
-  color: var(--ember);
-  border: 1px solid var(--border);
-  background: transparent;
-}
-
 /* ─── Work With Me ─── */
 
 .icp-section {
