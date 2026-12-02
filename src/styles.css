@@ -861,6 +861,27 @@ blockquote {
   border-color: var(--ember);
 }
 
+a.insight-card {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.insight-card__cta {
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ember);
+  transition: color 0.2s;
+}
+
+a.insight-card:hover .insight-card__cta {
+  color: var(--focus);
+}
+
 .insight-card h3 {
   font-family: var(--font-display);
   font-size: 1.25rem;
@@ -1063,6 +1084,83 @@ blockquote {
   line-height: 1.8;
   color: var(--muted-foreground);
   max-width: 40rem;
+}
+
+/* ─── Blog Post Page ─── */
+
+.post {
+  padding-block: 6rem 4rem;
+}
+
+.post__header {
+  margin-bottom: 2.5rem;
+}
+
+.post__title {
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  margin-bottom: 0.75rem;
+}
+
+.post__meta {
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+
+.post__content {
+  max-width: 42rem;
+  margin-inline: auto;
+}
+
+.post__content h2 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.post__content p {
+  font-size: 1.0625rem;
+  line-height: 1.8;
+  color: var(--muted-foreground);
+  margin-bottom: 1.25rem;
+}
+
+.post__lead {
+  font-size: 1.125rem;
+  color: var(--foreground);
+  line-height: 1.8;
+  font-style: italic;
+}
+
+.post__paper {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+
+.post__paper-inner {
+  max-width: 36rem;
+  margin-inline: auto;
+  padding: 2rem;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+
+.post__paper-form input[type="text"],
+.post__paper-form input[type="email"] {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  color: var(--foreground);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 0.75rem 1rem;
+  width: 100%;
+  transition: border-color 0.2s;
+}
+
+.post__paper-form input:focus {
+  outline: none;
+  border-color: var(--ember);
 }
 
 /* ─── Utilities ─── */
