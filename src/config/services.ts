@@ -147,7 +147,7 @@ export const servicesContent = {
         number: "03",
         title: "Govern",
         description:
-          "Strategic oversight during implementation. Govern external partners, review architectural decisions, provide decision support to leadership. We do not manage the work — we ensure the design is executed with integrity.",
+          "Strategic oversight during implementation. Govern external partners, review architectural decisions, provide decision support to leadership. We ensure the design is executed with integrity and the team builds the capability to sustain it.",
       },
       {
         number: "04",

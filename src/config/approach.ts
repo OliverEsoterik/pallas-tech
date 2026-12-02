@@ -34,7 +34,7 @@ export const approachContent = {
       number: "04",
       title: "Govern",
       timeframe: "Weeks 5\u201312",
-      description: "Strategic oversight during implementation. Govern external partners, review architectural and operational decisions, provide decision support to leadership. We do not manage the work \u2014 we ensure the design is executed with integrity and the team builds the capability to sustain it.",
+      description: "Strategic oversight during implementation. Govern external partners, review architectural and operational decisions, provide decision support to leadership. We ensure the design is executed with integrity and the team builds the capability to sustain it.",
       output: "Implementation governance \u2014 strategic alignment and quality assurance",
     },
     {
