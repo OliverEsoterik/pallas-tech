@@ -2,14 +2,14 @@ export const servicesContent = {
   hero: {
     eyebrow: "Services",
     title: "Strategic advisory for the most demanding operational environments.",
-    body: "Practice areas spanning the full lifecycle of operational architecture — from M&A diligence to platform strategy to regulatory compliance. Each engagement is grounded in production reality and strategic methodology.",
+    body: "Practice areas spanning the full lifecycle of operational architecture — from pre-transaction diligence and FinOps through operating model design, cloud strategy, and regulatory resilience. Each engagement is grounded in production reality and strategic methodology.",
   },
   practices: [
     {
       number: "01",
       title: "M&A, Transactions & Carve-Outs",
       description:
-        "Technology-focused support for private equity, corporate development, and post-acquisition integration. We assess technical risk, design separation architectures, and build integration roadmaps — without selling you an implementation team.",
+        "Technology-focused support for private equity, corporate development, and post-acquisition integration. We assess technical risk, design separation architectures, and build integration roadmaps.",
       services: [
         {
           title: "Technology & Infrastructure Due Diligence",
@@ -19,7 +19,7 @@ export const servicesContent = {
         {
           title: "IT Carve-Out & Separation Blueprint",
           description:
-            "Separation architecture design, TSA scope definition, transition sequencing, and critical risk register for entities being divested or spun off.",
+            "Separation architecture design, TSA scope definition, transition sequencing, and critical risk register for divestiture or spin-off entities.",
         },
         {
           title: "Post-Merger Integration Synergy Audit",
@@ -33,12 +33,12 @@ export const servicesContent = {
       number: "02",
       title: "IT Financial Management & FinOps",
       description:
-        "Rigorous cost transparency and sourcing strategy for IT leaders under fiscal pressure. We quantify where the money goes, identify structural inefficiencies, and build the business case for change — from cloud optimization to vendor consolidation.",
+        "Full cost transparency and sourcing strategy for IT leaders. We decompose spending across the technology estate, identify structural inefficiencies, and build the business case for change.",
       services: [
         {
           title: "Total Cost of Ownership Analysis",
           description:
-            "Full cost decomposition across cloud, on-premises, edge, and licensing. Identifies cost drivers, hidden spend, and Quick-Win savings opportunities.",
+            "Full cost decomposition across cloud, on-premises, edge, and licensing. Identifies cost drivers, hidden spend, and immediate savings opportunities.",
         },
         {
           title: "Make-or-Buy & Outsourcing Assessment",
@@ -48,15 +48,15 @@ export const servicesContent = {
         {
           title: "Managed Service Provider & Contract Audit",
           description:
-            "SLA compliance analysis, service delivery gap assessment, and negotiation leverage identification for contract renewals or retendering.",
+            "SLA compliance analysis, service delivery gap assessment, and negotiation positioning and leverage assessment for contract renewals or retendering.",
         },
         {
           title: "Cloud & License Optimization (FinOps)",
           description:
-            "Rightsizing analysis, license portfolio cleanup, architectural optimization levers — without performance degradation.",
+            "Rightsizing analysis, license portfolio cleanup, and architectural optimization levers.",
         },
       ],
-      engagement: "Starting point: Cost Diagnostic (2–3 weeks)",
+      engagement: "Starting point: Diagnostic Deep-Dive (1–2 weeks)",
     },
     {
       number: "03",
@@ -72,7 +72,7 @@ export const servicesContent = {
         {
           title: "ITSM & Process Maturity Assessment",
           description:
-            "Incident archeology, bottleneck analysis, on-call structure redesign, and automation opportunity identification. Moves teams from reactive firefighting to stable operations.",
+            "Incident archeology, bottleneck analysis, on-call structure redesign, and automation opportunity identification. Transitions teams from reactive operations to stable, predictable service delivery.",
         },
         {
           title: "Platform Engineering Readiness",
@@ -86,12 +86,12 @@ export const servicesContent = {
       number: "04",
       title: "Architecture, Cloud & Infrastructure Strategy",
       description:
-        "Objective technical advisory for major infrastructure decisions. We evaluate options without vendor bias, build decision matrices grounded in workload reality, and design gradual transformation roadmaps that respect operational continuity.",
+        "Objective technical advisory for major infrastructure decisions. We evaluate options, build decision matrices grounded in workload reality, and design transformation roadmaps built for operational continuity.",
       services: [
         {
           title: "Cloud vs. On-Premises / Datacenter Strategy",
           description:
-            "Per-workload placement analysis with 3-year investment plan. Cloud migration, repatriation, or hybrid — driven by data, not vendor preference.",
+            "Per-workload placement analysis with 3-year investment plan. Cloud migration, repatriation, or hybrid — driven by workload data, cost analysis, and risk profile.",
         },
         {
           title: "Modernization & Kubernetes Readiness",
@@ -104,13 +104,13 @@ export const servicesContent = {
             "Current tool landscape audit, target architecture design, and consolidation roadmap for end-to-end observability.",
         },
       ],
-      engagement: "Starting point: Strategy Diagnostic (2–3 weeks)",
+      engagement: "Starting point: Strategy Engagement (4–8 weeks)",
     },
     {
       number: "05",
       title: "Risk, Resilience & Compliance",
       description:
-        "Infrastructure-focused risk assessment for regulated environments. We identify single points of failure, Ransomware exposure, and regulatory gaps — with prioritized remediation plans that respect operational reality.",
+        "Infrastructure-focused risk assessment for regulated environments. We identify single points of failure, ransomware exposure, and regulatory gaps — with prioritized remediation plans aligned to operational constraints and regulatory timelines.",
       services: [
         {
           title: "Business Continuity & Backup Resilience Audit",
@@ -141,7 +141,7 @@ export const servicesContent = {
         number: "02",
         title: "Design",
         description:
-          "Target operating model, roadmap, sourcing architecture, governance framework. Concrete artifacts you can execute against, not slide decks.",
+          "Target operating model, roadmap, sourcing architecture, governance framework. Concrete artifacts designed for execution: operating model documents, transition roadmaps, governance frameworks, and decision matrices.",
       },
       {
         number: "03",
@@ -156,7 +156,7 @@ export const servicesContent = {
           "Reduce to a structured check-in cadence. You own the operations. Independence is built into the engagement model from day one.",
       },
     ],
-    cta: "Every engagement starts with a conversation. No pitch, no deck \u2014 just a discussion about what is breaking and whether we can help.",
+    cta: "Every engagement begins with a structured conversation. We assess the situation, evaluate alignment, and recommend a clear next step \u2014 without obligation.",
     link: {
       href: "/approach",
       label: "Read the Pallas Method \u2192",
@@ -164,7 +164,7 @@ export const servicesContent = {
   },
   principle: {
     heading: "How we are different.",
-    body: "We do not staff projects. We do not mark up subcontractors. We do not sell multi-year transformation programmes. Every engagement has an exit condition: your team running the operating model without us. That is how we know it worked.",
+    body: "Pallas Technology delivers focused, high-leverage operational strategy engagements. Every engagement produces concrete deliverables \u2014 operating models, roadmaps, governance frameworks \u2014 and includes an explicit exit condition: your team running the operating model independently.",
   },
 } as const;
 
