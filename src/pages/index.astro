@@ -6,7 +6,7 @@ import { siteConfig } from "../config/site";
 import { servicesContent } from "../config/services";
 import { approachContent } from "../config/approach";
 
-const featuredProfiles = servicesContent.profiles.slice(0, 2);
+const featuredPractices = servicesContent.practices.slice(0, 3);
 
 const siteUrl = Astro.site ?? new URL("http://localhost:4321");
 
@@ -80,20 +80,20 @@ const structuredData = {
         </h2>
 
         <div class="text-block reveal reveal-delay-1">
-          <p>Four client profiles, one method. Whether you're overwhelmed by operations, squeezed on costs, navigating an acquisition, or planning a major infrastructure decision — there's a starting point designed for your situation.</p>
+          <p>Five practice areas spanning the full lifecycle of operational architecture — from M&A diligence to platform strategy to regulatory compliance. Each is grounded in technical reality, not management theory.</p>
           <div class="hero-actions" style="margin-top: 2rem;">
-            <a class="button-link" href="/services">See which profile fits you <span aria-hidden="true">-></span></a>
+            <a class="button-link" href="/services">View practice areas <span aria-hidden="true">-></span></a>
           </div>
         </div>
 
-        <div style="margin-top: 3rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
-          {featuredProfiles.map((profile) => (
-            <div class="service-card reveal">
-              <div style="display: flex; align-items: flex-start; gap: 0.75rem; margin-bottom: 1rem;">
-                <div style="width: 2rem; height: 2rem; display: flex; align-items: center; justify-content: center; background: var(--surface-2); border: 1px solid var(--border); font-family: var(--font-sans); font-size: 0.675rem; font-weight: 700; color: var(--ember); flex-shrink: 0;">{profile.icon}</div>
-                <h3 style="font-family: var(--font-display); font-size: 1.125rem;">{profile.title}</h3>
+        <div style="margin-top: 3rem;">
+          {featuredPractices.map((practice) => (
+            <div class="course reveal" style="margin-bottom: 1rem;">
+              <span class="course-number">{practice.number}</span>
+              <div>
+                <h3 style="font-family: var(--font-display); font-size: 1.125rem; margin-bottom: 0.375rem;">{practice.title}</h3>
+                <p style="font-size: 0.875rem; line-height: 1.7; color: var(--muted-foreground);">{practice.description}</p>
               </div>
-              <p style="font-size: 0.875rem; line-height: 1.7; color: var(--muted-foreground);">{profile.pain}</p>
             </div>
           ))}
         </div>

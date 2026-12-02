@@ -1,134 +1,172 @@
 export const servicesContent = {
   hero: {
     eyebrow: "Services",
-    title: "You're an IT leader. I've seen your situation before.",
-    body: "Four common profiles. See which one fits — no diagnosis required on your end.",
+    title: "Strategic advisory for the most demanding operational environments.",
+    body: "Five practice areas spanning the full lifecycle of operational architecture — from M&A diligence to platform strategy to regulatory compliance. Each engagement is grounded in technical reality, not management theory.",
   },
-  profiles: [
+  practices: [
     {
-      id: "overwhelmed-ops",
-      icon: "FI",
-      title: "The Overwhelmed Ops Director",
-      subtitle: "Team drowning, can't hire fast enough, platform held together by tape",
-      pain: "Your team is fighting fires instead of building. Every deployment is anxious. Incident count is up, headcount is frozen, and leadership doesn't understand why a 'simple' platform upgrade takes six months.",
-      offerings: [
-        {
-          title: "Target Operating Model",
-          description: "Team topology, sourcing architecture, escalation paths, SLOs — designed for your actual constraints.",
-        },
-        {
-          title: "ITSM & Process Maturity",
-          description: "Incident archeology, bottleneck mapping, on-call structure redesign. Find out why things keep breaking.",
-        },
-        {
-          title: "Team Capability Building",
-          description: "Not training. Coaching for your leads, hiring support, retention strategy for overloaded teams.",
-        },
-        {
-          title: "Fractional Head of Operations",
-          description: "Strategic oversight while you hire. On-call decision support, governance, an exit condition built in.",
-        },
-      ],
-      entryPoint: {
-        label: "Start with a Diagnostic Deep-Dive",
-        detail: "1–2 weeks · €5k–€10k",
-        description: "Structured interviews, incident analysis, team workshops. You get a findings report with the 2–3 highest-leverage interventions — no obligation to continue.",
-      },
-    },
-    {
-      id: "cost-squeezed",
-      icon: "CO",
-      title: "The Cost-Squeezed IT Leader",
-      subtitle: "Cloud bill climbing, procurement under scrutiny, vendor contracts up for renewal",
-      pain: "Leadership is asking hard questions about IT spend. Your cloud bill grew 40% this year. Vendor contracts are renewing soon and you're not sure you're getting fair terms. You need actionable data, not another benchmarking report.",
-      offerings: [
-        {
-          title: "IT Total Cost of Ownership Analysis",
-          description: "Full cost breakdown across cloud, data centers, edge, and licenses. Identifies Quick-Win savings and structural inefficiencies.",
-        },
-        {
-          title: "Make-or-Buy & Outsourcing Assessment",
-          description: "Data-driven matrix: what to keep in-house, what to outsource, what to renegotiate. Includes business case for each decision.",
-        },
-        {
-          title: "MSP & Contract Audit",
-          description: "SLA compliance review, service delivery gap analysis, concrete leverage for renegotiation or retender.",
-        },
-        {
-          title: "Cloud & License Optimization (FinOps)",
-          description: "Rightsizing, license cleanup, architectural levers that cut cost without cutting performance.",
-        },
-      ],
-      entryPoint: {
-        label: "Start with a Cost Diagnostic",
-        detail: "2–3 weeks · €7k–€15k",
-        description: "Cloud billing data + contract review + stakeholder interviews. You get a quantified savings roadmap with prioritized Quick Wins.",
-      },
-    },
-    {
-      id: "pe-integration",
-      icon: "PE",
-      title: "The PE-Backed Integration Lead",
-      subtitle: "Post-acquisition, need to integrate without breaking production",
-      pain: "The deal closed. Now you need to merge IT systems, separate shared services, or migrate workloads — without dropping the ball on operations. Hidden costs, unknown technical debt, and integration complexity keep you up at night.",
-      offerings: [
+      number: "01",
+      title: "M&A, Transactions & Carve-Outs",
+      description:
+        "Technology-focused support for private equity, corporate development, and post-acquisition integration. We assess technical risk, design separation architectures, and build integration roadmaps — without selling you an implementation team.",
+      services: [
         {
           title: "Technology & Infrastructure Due Diligence",
-          description: "Red-flag and full due diligence: data room review, stakeholder interviews, CAPEX/OPEX risk assessment, 100-day plan for purchase price negotiation.",
+          description:
+            "Red-flag and full due diligence for acquisition targets. Data room review, stakeholder interviews, CAPEX/OPEX risk assessment, 100-day integration plan.",
         },
         {
           title: "IT Carve-Out & Separation Blueprint",
-          description: "Entflechtungs-architektur, TSA definition, critical risk register. Designed for speed without operational collapse.",
+          description:
+            "Separation architecture design, TSA scope definition, transition sequencing, and critical risk register for entities being divested or spun off.",
         },
         {
           title: "Post-Merger Integration Synergy Audit",
-          description: "Consolidation roadmap for infrastructure, cloud, tools — with quantified savings potential and dependency mapping.",
+          description:
+            "Consolidation roadmap for infrastructure, cloud, tooling, and licensing across merged entities. Quantified savings potential with dependency mapping.",
         },
       ],
-      entryPoint: {
-        label: "Start with a Due Diligence Sprint",
-        detail: "1–3 weeks · €8k–€20k",
-        description: "Accelerated assessment aligned to your closing timeline. Delivers a findings report with risk quantification and integration roadmap.",
-      },
+      engagement: "Starting point: Diagnostic Deep-Dive (1–2 weeks)",
     },
     {
-      id: "cto-big-bet",
-      icon: "CT",
-      title: "The CTO Before a Big Bet",
-      subtitle: "Cloud migration, K8s adoption, datacenter exit — need a second opinion on the plan",
-      pain: "You have a major infrastructure decision ahead. The vendors all have opinions. Your team has preferences. But the decision is yours and the consequences are multi-year. You need someone who can evaluate the options objectively — without selling you a implementation team.",
-      offerings: [
+      number: "02",
+      title: "IT Financial Management & FinOps",
+      description:
+        "Rigorous cost transparency and sourcing strategy for IT leaders under fiscal pressure. We quantify where the money goes, identify structural inefficiencies, and build the business case for change — from cloud optimization to vendor consolidation.",
+      services: [
+        {
+          title: "Total Cost of Ownership Analysis",
+          description:
+            "Full cost decomposition across cloud, on-premises, edge, and licensing. Identifies cost drivers, hidden spend, and Quick-Win savings opportunities.",
+        },
+        {
+          title: "Make-or-Buy & Outsourcing Assessment",
+          description:
+            "Data-driven evaluation framework for build vs. buy vs. partner decisions. Includes business case, risk assessment, and transition roadmap for each decision.",
+        },
+        {
+          title: "Managed Service Provider & Contract Audit",
+          description:
+            "SLA compliance analysis, service delivery gap assessment, and negotiation leverage identification for contract renewals or retendering.",
+        },
+        {
+          title: "Cloud & License Optimization (FinOps)",
+          description:
+            "Rightsizing analysis, license portfolio cleanup, architectural optimization levers — without performance degradation.",
+        },
+      ],
+      engagement: "Starting point: Cost Diagnostic (2–3 weeks)",
+    },
+    {
+      number: "03",
+      title: "Operating Model & Organizational Design",
+      description:
+        "For IT organizations that have outgrown their current operating model. We design team topologies, governance structures, and operational processes that scale — aligning technical delivery with business objectives.",
+      services: [
+        {
+          title: "Target Operating Model Design",
+          description:
+            "Team structure, skill profiles, sourcing architecture, governance rhythms, escalation paths, and SLO frameworks. Designed for your specific constraints.",
+        },
+        {
+          title: "ITSM & Process Maturity Assessment",
+          description:
+            "Incident archeology, bottleneck analysis, on-call structure redesign, and automation opportunity identification. Moves teams from reactive firefighting to stable operations.",
+        },
+        {
+          title: "Platform Engineering Readiness",
+          description:
+            "Developer experience assessment, deployment pipeline analysis, and capability roadmap for internal developer platforms. Includes business case for standardization investment.",
+        },
+      ],
+      engagement: "Starting point: Strategy Engagement (4–8 weeks)",
+    },
+    {
+      number: "04",
+      title: "Architecture, Cloud & Infrastructure Strategy",
+      description:
+        "Objective technical advisory for major infrastructure decisions. We evaluate options without vendor bias, build decision matrices grounded in workload reality, and design gradual transformation roadmaps that respect operational continuity.",
+      services: [
         {
           title: "Cloud vs. On-Premises / Datacenter Strategy",
-          description: "Per-workload decision matrix (cloud migration vs. repatriation vs. hybrid) with 3-year investment plan and risk assessment.",
+          description:
+            "Per-workload placement analysis with 3-year investment plan. Cloud migration, repatriation, or hybrid — driven by data, not vendor preference.",
         },
         {
           title: "Modernization & Kubernetes Readiness",
-          description: "Technical debt assessment, IaC review, team capability audit. Gradual, low-risk transformation roadmap.",
+          description:
+            "Technical debt assessment, infrastructure-as-code review, team capability audit. Incremental, low-risk transformation roadmap.",
         },
         {
           title: "Observability & Monitoring Architecture",
-          description: "Current tool landscape audit, target architecture for end-to-end observability, consolidation recommendations.",
+          description:
+            "Current tool landscape audit, target architecture design, and consolidation roadmap for end-to-end observability.",
+        },
+      ],
+      engagement: "Starting point: Strategy Diagnostic (2–3 weeks)",
+    },
+    {
+      number: "05",
+      title: "Risk, Resilience & Compliance",
+      description:
+        "Infrastructure-focused risk assessment for regulated environments. We identify single points of failure, Ransomware exposure, and regulatory gaps — with prioritized remediation plans that respect operational reality.",
+      services: [
+        {
+          title: "Business Continuity & Backup Resilience Audit",
+          description:
+            "Backup architecture review, RTO/RPO validation, restore test protocol assessment, and ransomware exposure mapping. Delivers prioritized hardening plan.",
         },
         {
           title: "NIS2 / DORA / ISO 27001 Gap Assessment",
-          description: "Infrastructure-focused regulatory readiness report with prioritized remediation roadmap and cost estimates.",
+          description:
+            "Infrastructure-centric regulatory readiness assessment. Prioritized remediation roadmap with cost estimates for achieving compliance.",
         },
       ],
-      entryPoint: {
-        label: "Start with a Strategy Diagnostic",
-        detail: "2–3 weeks · €8k–€15k",
-        description: "Architecture review, workload analysis, stakeholder interviews. You get an objective decision matrix and a recommendation — no vendor bias, no implementation team to sell you.",
-      },
+      engagement: "Starting point: Diagnostic Deep-Dive (1–2 weeks)",
     },
   ],
-  howWeWork: {
-    heading: "How any engagement works.",
-    body: "No matter which profile fits, the method is the same: diagnose first, design second, enable third, step back. Every engagement has an exit condition — the goal is your independence.",
-    principle: "No delivery. No body shop. No vendor lock-in. You keep architectural control. We provide the clarity, the governance, and the operating system to make stability sustainable.",
+  engagements: {
+    heading: "Engagement models",
+    description:
+      "Every practice area can be engaged through one of four models, depending on scope, urgency, and your team's capacity. All engagements share the same methodology: diagnose, design, enable, step back.",
+    models: [
+      {
+        title: "Diagnostic Deep-Dive",
+        duration: "1–2 weeks",
+        range: "€5k–€10k",
+        description:
+          "Structured assessment with findings report. Delivers a clear hypothesis about the 2–3 highest-leverage interventions — no obligation to continue.",
+      },
+      {
+        title: "Operations Strategy & Target Operating Model",
+        duration: "4–8 weeks",
+        range: "€20k–€40k",
+        description:
+          "Full operating model design: team topology, sourcing architecture, governance framework, transition roadmap, and business case. The core engagement for organizations ready to stabilize.",
+      },
+      {
+        title: "Team Capability Building",
+        duration: "Part of engagement or standalone",
+        range: "€10k–€20k",
+        description:
+          "Upskilling needs analysis, technical leadership coaching, hiring support, and retention strategy. Capability transfer that survives the engagement.",
+      },
+      {
+        title: "Advisory Retainer / Fractional Head of Operations",
+        duration: "3–12 months",
+        range: "€10k–€25k/month",
+        description:
+          "Part-time strategic leadership for organizations that need senior operational guidance without a full-time hire. Explicit exit condition built into every engagement.",
+      },
+    ],
+  },
+  principle: {
+    heading: "How we are different.",
+    body: "We do not staff projects. We do not mark up subcontractors. We do not sell multi-year transformation programmes. Every engagement has an exit condition: your team running the operating model without us. That is how we know it worked.",
     link: {
       href: "/approach",
-      label: "Read the full Pallas Method →",
+      label: "Read the Pallas Method →",
     },
   },
 } as const;

@@ -22,64 +22,71 @@ const structuredData = {
     <section class="page-hero">
       <div class="container">
         <p class="label-eyebrow reveal">{servicesContent.hero.eyebrow}</p>
-        <h1 class="display reveal reveal-delay-1" style="max-width: 36rem;">{servicesContent.hero.title}</h1>
-        <p class="reveal reveal-delay-2" style="max-width: 32rem;">{servicesContent.hero.body}</p>
+        <h1 class="display hero-title reveal reveal-delay-1">{servicesContent.hero.title}</h1>
+        <p class="hero-subtitle reveal reveal-delay-2">{servicesContent.hero.body}</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <div class="profile-grid">
-          {servicesContent.profiles.map((profile) => (
-            <article class="profile-card reveal">
-              <div class="profile-card__header">
-                <div class="profile-card__icon" aria-hidden="true">{profile.icon}</div>
-                <div>
-                  <h2 class="profile-card__title">{profile.title}</h2>
-                  <p class="profile-card__subtitle">{profile.subtitle}</p>
+        {servicesContent.practices.map((practice) => (
+          <div class="practice reveal">
+            <div class="practice__header">
+              <span class="practice__number">{practice.number}</span>
+              <div class="practice__heading">
+                <h2 class="practice__title">{practice.title}</h2>
+                <p class="practice__description">{practice.description}</p>
+              </div>
+            </div>
+
+            <div class="practice__services">
+              {practice.services.map((service) => (
+                <div class="practice__service">
+                  <h3 class="practice__service-title">{service.title}</h3>
+                  <p class="practice__service-desc">{service.description}</p>
                 </div>
+              ))}
+            </div>
+
+            <p class="practice__engagement">{practice.engagement}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="section surface-section">
+      <div class="container">
+        <div class="section-intro">
+          <p class="label-eyebrow reveal">{servicesContent.engagements.heading}</p>
+          <p class="section-intro__body reveal reveal-delay-1">{servicesContent.engagements.description}</p>
+        </div>
+
+        <div class="engagement-grid">
+          {servicesContent.engagements.models.map((model) => (
+            <div class="engagement-card reveal">
+              <h3 class="engagement-card__title">{model.title}</h3>
+              <div class="engagement-card__meta">
+                <span>{model.duration}</span>
+                <span class="engagement-card__range">{model.range}</span>
               </div>
-
-              <div class="profile-card__pain">
-                <p>{profile.pain}</p>
-              </div>
-
-              <ul class="profile-card__offerings">
-                {profile.offerings.map((offering) => (
-                  <li>
-                    <strong>{offering.title}</strong>
-                    <p>{offering.description}</p>
-                  </li>
-                ))}
-              </ul>
-
-              <div class="profile-card__entry">
-                <p class="profile-card__entry-label">
-                  <span class="ember-dot" aria-hidden="true"></span>
-                  {profile.entryPoint.label}
-                </p>
-                <p class="profile-card__entry-detail">{profile.entryPoint.detail}</p>
-                <p class="profile-card__entry-desc">{profile.entryPoint.description}</p>
-              </div>
-
-              <a class="button-link" href="/contact">Book a diagnostic call <span aria-hidden="true">→</span></a>
-            </article>
+              <p class="engagement-card__description">{model.description}</p>
+            </div>
           ))}
         </div>
       </div>
     </section>
 
-    <section class="section surface-section">
+    <section class="section">
       <div class="container section-grid">
         <div class="section-kicker">
-          <p class="label-eyebrow reveal">How we work</p>
+          <p class="label-eyebrow reveal">Positioning</p>
         </div>
         <div class="reveal">
-          <p style="font-size: 1.125rem; line-height: 1.8; color: var(--muted-foreground); margin-bottom: 1.5rem;">{servicesContent.howWeWork.body}</p>
-          <div style="background: var(--surface-2); border-left: 2px solid var(--ember); padding: 1.5rem 2rem; margin-bottom: 1.5rem;">
-            <p style="font-size: 1rem; line-height: 1.7; color: var(--foreground); font-style: italic;">{servicesContent.howWeWork.principle}</p>
+          <p class="principle-text">{servicesContent.principle.body}</p>
+          <div class="hero-actions" style="margin-top: 2.5rem;">
+            <a class="button-link" href={servicesContent.principle.link.href}>{servicesContent.principle.link.label}</a>
+            <a class="button-link button-link--outline" href="/contact">Book a call <span aria-hidden="true">→</span></a>
           </div>
-          <a class="button-link button-link--outline" href={servicesContent.howWeWork.link.href}>{servicesContent.howWeWork.link.label}</a>
         </div>
       </div>
     </section>

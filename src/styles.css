@@ -871,130 +871,134 @@ blockquote {
   transition-delay: 0.3s !important;
 }
 
-/* ─── Profile Cards (Services Page) ─── */
+/* ─── Practice Areas (Services Page) ─── */
 
-.profile-grid {
+.practice {
+  padding-block: 3rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.practice:first-child {
+  padding-top: 0;
+}
+
+.practice:last-child {
+  border-bottom: none;
+}
+
+.practice__header {
+  display: grid;
+  grid-template-columns: 3rem 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.practice__number {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--ember);
+  line-height: 1;
+  margin-top: 0.15em;
+}
+
+.practice__title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.practice__description {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--muted-foreground);
+  max-width: 48rem;
+}
+
+.practice__services {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 2rem;
+  gap: 1.5rem 2rem;
+  margin-bottom: 1.5rem;
 }
 
-.profile-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  padding: 2rem;
-  display: flex;
-  flex-direction: column;
-  gap: 1.25rem;
-  transition: border-color 0.3s;
-}
-
-.profile-card:hover {
-  border-color: var(--ember);
-}
-
-.profile-card__header {
-  display: flex;
-  align-items: flex-start;
-  gap: 1rem;
-}
-
-.profile-card__icon {
-  width: 2.5rem;
-  height: 2.5rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--surface-2);
-  border: 1px solid var(--border);
-  font-family: var(--font-sans);
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--ember);
-  flex-shrink: 0;
-}
-
-.profile-card__title {
+.practice__service-title {
   font-family: var(--font-display);
-  font-size: 1.25rem;
-  margin-bottom: 0.25rem;
+  font-size: 1.0625rem;
+  margin-bottom: 0.375rem;
 }
 
-.profile-card__subtitle {
-  font-size: 0.8125rem;
-  color: var(--muted-foreground);
-  line-height: 1.5;
-}
-
-.profile-card__pain {
-  background: var(--surface-2);
-  padding: 1.25rem;
-  border-left: 2px solid var(--ember);
-}
-
-.profile-card__pain p {
-  font-size: 0.9375rem;
+.practice__service-desc {
+  font-size: 0.875rem;
   line-height: 1.7;
   color: var(--muted-foreground);
 }
 
-.profile-card__offerings {
-  display: grid;
-  gap: 1rem;
-}
-
-.profile-card__offerings li {
-  padding-left: 1rem;
-  border-left: 1px solid var(--border);
-}
-
-.profile-card__offerings strong {
-  display: block;
-  font-family: var(--font-display);
-  font-size: 1rem;
-  color: var(--foreground);
-  margin-bottom: 0.25rem;
-}
-
-.profile-card__offerings p {
-  font-size: 0.875rem;
-  line-height: 1.6;
-  color: var(--muted-foreground);
-}
-
-.profile-card__entry {
-  background: var(--surface-2);
-  padding: 1.25rem;
-  margin-top: auto;
-}
-
-.profile-card__entry-label {
+.practice__engagement {
   font-size: 0.8125rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--ember);
-  margin-bottom: 0.5rem;
-}
-
-.profile-card__entry-label .ember-dot {
-  margin-right: 0.375rem;
-}
-
-.profile-card__entry-detail {
-  font-size: 0.875rem;
-  color: var(--muted-foreground);
-  margin-bottom: 0.375rem;
-}
-
-.profile-card__entry-desc {
-  font-size: 0.8125rem;
-  line-height: 1.6;
   color: var(--muted);
+  font-style: italic;
 }
 
-.profile-card > .button-link {
-  align-self: flex-start;
+/* ─── Section Intro ─── */
+
+.section-intro {
+  margin-bottom: 3rem;
+}
+
+.section-intro__body {
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--muted-foreground);
+  max-width: 40rem;
+}
+
+/* ─── Engagement Grid ─── */
+
+.engagement-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.engagement-card {
+  background: var(--surface-2);
+  padding: 2rem;
+  border: 1px solid var(--border);
+}
+
+.engagement-card__title {
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  margin-bottom: 0.75rem;
+}
+
+.engagement-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.8125rem;
+  color: var(--muted-foreground);
+}
+
+.engagement-card__range {
+  color: var(--ember);
+  font-weight: 600;
+}
+
+.engagement-card__description {
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: var(--muted-foreground);
+}
+
+/* ─── Principle / Positioning ─── */
+
+.principle-text {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: var(--muted-foreground);
+  max-width: 40rem;
 }
 
 /* ─── Utilities ─── */
@@ -1066,12 +1070,25 @@ blockquote {
     padding-block: 1.5rem;
   }
 
-  .profile-grid {
+  .practice__services {
+    grid-template-columns: 1fr;
+  }
+
+  .engagement-grid {
     grid-template-columns: 1fr;
   }
 
   .page-hero {
     padding-block: 6rem 2rem;
+  }
+
+  .practice {
+    padding-block: 2rem;
+  }
+
+  .practice__header {
+    grid-template-columns: 2rem 1fr;
+    gap: 1rem;
   }
 
   .about-timeline li {
