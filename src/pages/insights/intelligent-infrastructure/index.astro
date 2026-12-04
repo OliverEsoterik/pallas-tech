@@ -1,0 +1,74 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import Footer from "../../../components/Footer.astro";
+import Nav from "../../../components/Nav.astro";
+import ResearchPaperForm from "../../../components/ResearchPaperForm.astro";
+---
+
+<BaseLayout
+  title="Intelligent Infrastructure"
+  description="This paper examines the gap between cloud computing adoption hype and disciplined implementation, arguing that successful infrastructure modernization requires a people-centric, context-sensitive approach rather than top-down mandates."
+>
+  <Nav />
+
+  <main id="main">
+    <article class="post">
+      <div class="container">
+        <div class="post__header">
+          <p class="label-eyebrow">Research · 7 pages</p>
+          <h1 class="display post__title">Intelligent Infrastructure</h1>
+          <p class="post__meta" style="font-style: italic;">A People-Centric Framework for Enterprise Modernization</p>
+          <p class="post__meta">Oliver Bock · 2026</p>
+        </div>
+
+        <div class="post__content">
+          <p class="post__lead">
+            Moving to the cloud simply because &ldquo;everybody is doing it&rdquo; is a poor investment decision. A rigorous, context-sensitive rationale is required — and it begins with understanding your people.
+          </p>
+
+          <hr />
+
+          <h2>Abstract</h2>
+
+          <p>
+            This paper examines the gap between cloud computing adoption hype and disciplined implementation, arguing that successful infrastructure modernization requires a people-centric, context-sensitive approach rather than top-down mandates. Drawing on institutional theory, technology acceptance models, and situated learning theory, it develops a framework for &ldquo;intelligent infrastructure&rdquo; — defined by the organizational wisdom to make investment decisions that protect people and enable progress.
+          </p>
+
+          <h2>Structure</h2>
+
+          <p>The paper is organized in three parts:</p>
+
+          <ol>
+            <li>
+              <strong>Introduction &amp; Problem Framing</strong> — The tension between cloud enthusiasm and disciplined decision-making. Why the question is not &ldquo;cloud or no cloud&rdquo; but &ldquo;what problem are we solving, and for whom?&rdquo;
+            </li>
+            <li>
+              <strong>Theoretical Foundations</strong> — Institutional pressures and mimetic isomorphism in IT strategy; technology acceptance and the limits of coercion; situated learning and scaffolding as an alternative to top-down mandates.
+            </li>
+            <li>
+              <strong>Pragmatic Architecture: The Tiered Platform Spectrum</strong> — A practical, user-centered approach to platform design that meets teams where they are. Mapping users to platform tiers, navigating heterogeneity, and building internal paved roads without mandating a single tool for everyone.
+            </li>
+          </ol>
+
+          <h2>Why this paper</h2>
+
+          <p>
+            Enterprise IT is caught between conflicting pressures: cloud-first mandates from leadership, operational reality from teams, and the persistent finding that roughly a third of cloud spend is wasted. This paper does not argue for or against cloud — it argues for a <em>decision-making discipline</em> that accounts for organizational context, existing capabilities, and the people who actually run the infrastructure.
+          </p>
+
+          <p>
+            The framework is built for practitioners: infrastructure leaders, CTOs, platform engineers, and anyone who has been told &ldquo;we go cloud first&rdquo; without a rationale they could defend.
+          </p>
+        </div>
+
+        <ResearchPaperForm
+          title="Intelligent Infrastructure"
+          description="A People-Centric Framework for Enterprise Modernization — full research paper."
+          pageCount="7 pages"
+        />
+      </div>
+    </article>
+  </main>
+
+  <Footer />
+</BaseLayout>

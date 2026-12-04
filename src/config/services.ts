@@ -125,6 +125,35 @@ export const servicesContent = {
       ],
       engagement: "Starting point: Diagnostic Deep-Dive (1–2 weeks)",
     },
+    {
+      number: "06",
+      title: "IT Procurement & Vendor Strategy",
+      description:
+        "Strategic advisory for IT procurement, vendor selection, and supplier governance. Built for organizations that have outgrown ad-hoc purchasing and need a structured approach to managing their technology partner ecosystem.",
+      services: [
+        {
+          title: "Vendor Landscape & Sourcing Strategy",
+          description:
+            "Comprehensive mapping of the current supplier ecosystem, spend aggregation, dependency analysis, and strategic sourcing options for each category.",
+        },
+        {
+          title: "Contract & Commercial Advisory",
+          description:
+            "Negotiation support across T\u0026M, managed services, Rahmenverträge, and outcome-based agreements. Includes SLA design, penalty/credit mechanics, and pricing model evaluation.",
+        },
+        {
+          title: "Managed Service Provider Governance",
+          description:
+            "Operational governance design, service delivery review cadence, escalation mechanics, and performance-to-contract tracking.",
+        },
+        {
+          title: "RFP & Tender Management",
+          description:
+            "Requirements definition, supplier shortlisting, scoring framework design, and end-to-end tender process support.",
+        },
+      ],
+      engagement: "Starting point: Diagnostic Deep-Dive (1–2 weeks)",
+    },
   ],
   interim: {
     heading: "Interim Leadership",
